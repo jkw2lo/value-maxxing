@@ -53,7 +53,8 @@ If the reply gets cut off, switch to **three smaller prompts** and paste all thr
 | `prompts/` | Copy-paste prompts for any AI tool |
 | `schema/` | JSON Schema for a report, in full and split into three parts |
 | `FRAMEWORK.md` | The method: the four calculations each report makes and how the report is layered |
-| `build-artifact.mjs` / `build-demo.mjs` / `build-prompts.mjs` | Build scripts (Node, no dependencies) |
+| `build-artifact.mjs` / `build-demo.mjs` / `build-prompts.mjs` / `build-package.mjs` | Build scripts (Node, no dependencies) |
+| `package-README.md` | The README inside the shareable kit zip |
 
 ## Building
 
@@ -61,6 +62,7 @@ If the reply gets cut off, switch to **three smaller prompts** and paste all thr
 node build-demo.mjs      # viewer.html + samples/*.json → docs/index.html
 node build-artifact.mjs  # viewer.html → artifact.html
 node build-prompts.mjs   # viewer.html → prompts/*.md + schema/*.schema.json
+node build-package.mjs   # → package/value-maxxing-kit.zip, the shareable kit (viewer, prompts, schema, example reports)
 ```
 
 To add a report to the demo, open it in the app, choose **Download → Report file**, and pull out its data. The file has a `<script id="vm-report-data">` tag holding `{ expertise, report }`. Save that as `samples/<name>.json`, then run `node build-demo.mjs`.
