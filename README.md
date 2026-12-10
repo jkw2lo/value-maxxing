@@ -2,7 +2,7 @@
 
 Type a product category and get a **buying strategy**: what's worth buying, what to pay, and when to buy it, instead of a single "best product" pick.
 
-**[Open the live demo →](https://jkw2lo.github.io/value-maxxing/)** It has twelve sample reports, including diamond tennis bracelets, robot vacuums, whey protein, laundry pods, Japanese sunscreen, champagne and Porsches.
+**[Open the live demo →](https://jkw2lo.github.io/value-maxxing/)** It has fifteen sample reports, including office chairs, espresso machines, golf balls, diamond tennis bracelets, robot vacuums, whey protein, laundry pods, Japanese sunscreen, champagne and Porsches.
 
 ![Demo home: sample reports](screenshots/home.png)
 

@@ -1,0 +1,1836 @@
+{
+ "expertise": "intermediate",
+ "saved_at": "2026-12-10T18:34:07.979Z",
+ "report": {
+  "generated_at": "2026-12-10",
+  "category": "Espresso machines",
+  "scope": "New pump-driven home espresso machines: semi-automatics, built-in-grinder machines, super-automatics, and manual lever or portable units. Excludes pod/capsule machines, refurbished or used units, moka pots and steam-driven toy machines.",
+  "primer": {
+   "what_it_is": "A semi-automatic espresso machine heats water and pushes it through finely ground coffee at about 9 bar. You supply the grinder, dose, tamp and milk technique. Box pressure claims like '15 bar' are not meaningful.",
+   "must_haves": [
+    {
+     "feature": "Real 9-bar extraction",
+     "why": "Boxes say 15 or 20 bar, which is the pump rating. Good machines limit it to about 9 bar at the coffee."
+    },
+    {
+     "feature": "Proper 54–58mm portafilter with non-pressurized baskets",
+     "why": "Pressurized baskets fake crema, hide bad grinding and cap shot quality."
+    },
+    {
+     "feature": "Grinder that goes fine in small steps",
+     "why": "On a built-in grinder, check the step count. A separate hand or electric grinder both work."
+    },
+    {
+     "feature": "Temperature stability",
+     "why": "Look for PID (electronic temperature control) or a heavy brass boiler or group."
+    },
+    {
+     "feature": "Steam wand that can make microfoam",
+     "why": "Needed if you drink milk drinks."
+    }
+   ],
+   "premium_features": [
+    {
+     "feature": "PID, pre-infusion and pressure gauge",
+     "why": "About $100–200 more; adds consistency and diagnostics."
+    },
+    {
+     "feature": "Dual boiler or heat exchanger",
+     "why": "About $1,500 and up; brew and steam at the same time."
+    },
+    {
+     "feature": "Auto-steam wand (Bambino Plus)",
+     "why": "Consistent milk with no practice; about $100 more than the Bambino."
+    },
+    {
+     "feature": "Built-in grinder (Barista Express/Pro)",
+     "why": "Convenient, but you pay in grinder quality and repair risk, since one failure takes out the whole machine."
+    }
+   ],
+   "avoid": [
+    {
+     "thing": "Pressurized-basket-only machines (Stilosa and similar)",
+     "why": "Shot quality has a low ceiling."
+    },
+    {
+     "thing": "Steam-driven 'espresso' machines (Mr. Coffee steam units)",
+     "why": "They can't reach real espresso pressure."
+    },
+    {
+     "thing": "Bundles padded with a cheap tamper, plastic scale and weak grinder",
+     "why": "Accessories are low quality and can be bought separately and cheaper."
+    },
+    {
+     "thing": "Aluminum-boiler machines at premium prices",
+     "why": "They are fine, but don't pay a premium for them."
+    }
+   ]
+  },
+  "verdict": {
+   "headline": "Gaggia Classic Pro E24 is the value pick; Profitec Go is the step-up. Budget $150–$350 for a grinder.",
+   "signal": "BUY_NOW",
+   "confidence": "Medium: only a few prices were confirmed at stores; the rest are search-snippet figures or estimates.",
+   "reasoning": "The Gaggia is the best value per year of life (10–15+ years, repairable, 58mm portafilter). At $499 it is about 11% above the $449 buy-under, roughly typical, and it is rarely deeply discounted, so waiting buys little. Sub-$150 machines and mid-priced all-in-ones are traps.",
+   "price_watch_summary": "Gaggia Classic Pro E24 is $499 at Whole Latte Love (regular $549) against a $449 buy-under; aggregators showed $410–550. Bambino Plus is $399.95 (list $499.95) against $349. Profitec Go rarely discounts: buy at about $1,059."
+  },
+  "recommendation": {
+   "action": "WAIT",
+   "product": "Gaggia Classic Pro E24",
+   "retailer": "Whole Latte Love",
+   "current_price": 499,
+   "usual_low": 410,
+   "usual_high": 549,
+   "strike_price": 449,
+   "pack_size": 1,
+   "strike_unit_price": 449,
+   "wait_for": "a sale near $449",
+   "why": "At $499 (sale; regular $549) it is slightly above the $449 target but roughly typical, and it is the pick for most readers."
+  },
+  "normalization": {
+   "unit": "Machine price, judged by total working-system cost per year of expected life",
+   "unit_short": "machine",
+   "unit_rationale": "Sticker price misleads because a machine is only part of the system (grinder, accessories) and lifespans vary 5x or more. Total system cost per year of life is the true measure, but a shopper counts machines on the shelf, so prices below are per machine.",
+   "quality_adjustment": "Machine price is converted from per-year-of-life: the sweet spot is about $60–75 per year of expected life, which corresponds to a $450–550 machine ($700–$900 whole system with a good grinder). Shot-quality factor (a judgment, not measured): 0.5 pressurized-basket machine, 1.0 decent entry semi-auto with decent grinder, 1.2 PID-equipped 54–58mm, 1.4 heat-exchanger or dual-boiler. Estimated lifespans: budget plastic thermoblock 2–4 years, mid-range Breville and De'Longhi 4–7, Gaggia, Rancilio and Lelit 10–15+, Profitec and Rocket 15+.",
+   "formula": "value score = (shot-quality factor × years of life) ÷ total system cost (machine + grinder + required accessories). Examples: Stilosa 0.0075; Bambino Plus 0.0116; Gaggia Classic Pro about 0.0155–0.0203 (best); Profitec Go 0.0138.",
+   "bands": [
+    {
+     "label": "Budget 'espresso-style'",
+     "low": 60,
+     "high": 200,
+     "verdict": "Expensive per year of life: pressurized baskets, plastic parts, 2–4 year life."
+    },
+    {
+     "label": "Entry semi-automatic",
+     "low": 250,
+     "high": 500,
+     "verdict": "Sweet spot for most buyers; Gaggia and Bambino Plus live here. Add $70–$350 for a grinder."
+    },
+    {
+     "label": "Built-in grinder machines",
+     "low": 500,
+     "high": 850,
+     "verdict": "Convenient, but the grinder can't be upgraded; Barista Express is the best value on sale at $500–550."
+    },
+    {
+     "label": "Enthusiast single-boiler and heat-exchanger",
+     "low": 570,
+     "high": 2200,
+     "verdict": "Real but small cup gains for the extra money; Profitec Go is the best value here."
+    }
+   ],
+   "size_economics": "Coffee costs about $0.30–0.40 per shot (2 shots a day). Machine cost adds: a $400 machine over 5 years is about $0.22 per shot; a $1,100 machine over 12 years is about $0.13 per shot."
+  },
+  "diminishing_returns": {
+   "knee_unit_price": 499,
+   "knee_example": "Gaggia Classic Pro E24 at $499 (Whole Latte Love sale, regular $549), or Breville Bambino Plus at $399.95 if you want auto-milk and speed.",
+   "below_knee": "You get a pressurized-basket machine or a weak grinder. Shot quality has a ceiling and the machine is replaced within a few years.",
+   "above_knee": "Buys temperature stability, simultaneous brew and steam (Profitec Go, Lelit Bianca, Rocket Appartamento), build quality and quieter pumps. These are real but small cup gains for an extra $600 to $1,700.",
+   "curve": [
+    {
+     "unit_price": 60,
+     "quality": 15,
+     "label": "Steam-driven/budget floor"
+    },
+    {
+     "unit_price": 130,
+     "quality": 32,
+     "label": "Budget tier (Stilosa-class)"
+    },
+    {
+     "unit_price": 250,
+     "quality": 55,
+     "label": null
+    },
+    {
+     "unit_price": 400,
+     "quality": 74,
+     "label": "Bambino Plus"
+    },
+    {
+     "unit_price": 499,
+     "quality": 82,
+     "label": "Sweet spot: Gaggia Classic Pro E24"
+    },
+    {
+     "unit_price": 850,
+     "quality": 86,
+     "label": null
+    },
+    {
+     "unit_price": 1059,
+     "quality": 90,
+     "label": "Profitec Go"
+    },
+    {
+     "unit_price": 1500,
+     "quality": 92,
+     "label": null
+    },
+    {
+     "unit_price": 2200,
+     "quality": 94,
+     "label": null
+    }
+   ]
+  },
+  "awards": {
+   "best_overall": {
+    "product": "Profitec Go",
+    "why": "Wirecutter's top pick for new and skilled enthusiasts; best of class value-adjusted, with build quality and temperature stability."
+   },
+   "best_value": {
+    "product": "Gaggia Classic Pro E24",
+    "why": "Best value score of the set: 58mm portafilter, repairable, 10–15+ year life. Budget $150–$350 for a grinder."
+   },
+   "best_budget": {
+    "product": "Breville Bambino Plus",
+    "why": "Cheapest path that isn't a mistake: $399.95 on sale, auto-milk and fast heat-up. Gives up long-term repairability."
+   },
+   "best_premium": {
+    "product": "",
+    "why": ""
+   },
+   "best_for_beginners": {
+    "product": "Breville Bambino Plus",
+    "why": "Auto-steam wand gives consistent milk with no practice; easier and faster than the Gaggia."
+   },
+   "longest_lasting": {
+    "product": "Profitec Go",
+    "why": "Estimated 15+ year life; repairable, built to be serviced."
+   },
+   "avoid": {
+    "product": "De'Longhi Stilosa EC260",
+    "why": "Pressurized baskets, plastic parts and a 2–4 year life make it worse per year than a $500 machine."
+   }
+  },
+  "spec_criteria": [
+   {
+    "spec": "Basket and portafilter type",
+    "weight": 35,
+    "what_good_looks_like": "Non-pressurized (dual-wall) baskets in a 54–58mm portafilter",
+    "how_to_check": "Check the spec sheet for \"non-pressurized basket\" or \"dual-wall\"; \"pressurized\" only means a shot ceiling",
+    "why_it_matters": "Pressurized baskets fake crema, hide bad grinding and cap shot quality"
+   },
+   {
+    "spec": "Grinder quality",
+    "weight": 30,
+    "what_good_looks_like": "Goes fine in small steps; good burrs and adjustability",
+    "how_to_check": "Check step count, burr type and adjustability",
+    "why_it_matters": "Matters as much as the machine; a $30 blade grinder makes a $499 Gaggia perform like a budget machine"
+   },
+   {
+    "spec": "Temperature control",
+    "weight": 15,
+    "what_good_looks_like": "PID control or a heavy brass boiler or group",
+    "how_to_check": "Look for \"PID\" or \"brass boiler\" in the spec sheet",
+    "why_it_matters": "Temperature stability makes shots consistent"
+   },
+   {
+    "spec": "Serviceability",
+    "weight": 10,
+    "what_good_looks_like": "Long warranty and good parts availability, e.g. 2-year parts and labor on the Gaggia at Whole Latte Love",
+    "how_to_check": "Check warranty length and parts availability",
+    "why_it_matters": "Best predictor of lifespan"
+   },
+   {
+    "spec": "Steam power",
+    "weight": 10,
+    "what_good_looks_like": "A wand that can make microfoam",
+    "how_to_check": "Check wand type and reviews of steam performance",
+    "why_it_matters": "Matters only if you drink milk drinks"
+   }
+  ],
+  "marketing_noise": [
+   {
+    "claim": "\"15 bar\" / \"20 bar\"",
+    "reality": "Pump rating, not extraction pressure; good machines limit it to about 9 bar at the coffee"
+   },
+   {
+    "claim": "\"Barista quality\"",
+    "reality": "Doesn't predict shot quality"
+   },
+   {
+    "claim": "\"Crema system\"",
+    "reality": "Doesn't predict quality; pressurized baskets fake crema"
+   },
+   {
+    "claim": "\"Italian pump\"",
+    "reality": "The pump brand doesn't matter"
+   },
+   {
+    "claim": "\"Professional\"",
+    "reality": "Doesn't predict quality"
+   },
+   {
+    "claim": "Wattage",
+    "reality": "Doesn't predict quality"
+   }
+  ],
+  "value_traps": [
+   {
+    "trap": "The sub-$150 \"15 bar\" machine (Stilosa, Casabrews, Gevi, Cuisinart)",
+    "why_it_looks_good": "Looks like a $350 saving",
+    "why_it_isnt": "Pressurized baskets, plastic parts and a 2–4 year life make it worse per year than a $500 machine",
+    "instead": "Save for the Gaggia or Bambino Plus"
+   },
+   {
+    "trap": "Mid-priced all-in-one with built-in grinder (Ninja Luxe ~$500, Calphalon ~$600)",
+    "why_it_looks_good": "Looks like a full setup",
+    "why_it_isnt": "Costs nearly as much as the Barista Express, which has better community support",
+    "instead": "Barista Express on sale at about $500"
+   },
+   {
+    "trap": "Premium super-automatic (Jura E8 ~$2,000)",
+    "why_it_looks_good": "Convenience",
+    "why_it_isnt": "You pay for convenience, not espresso quality, and repairs are expensive",
+    "instead": "Only worth it if you won't touch a portafilter"
+   },
+   {
+    "trap": "Machine-only purchase",
+    "why_it_looks_good": "Lower upfront cost",
+    "why_it_isnt": "A $499 Gaggia with a $30 blade grinder performs like a budget machine",
+    "instead": "Always budget $150 or more for a grinder"
+   },
+   {
+    "trap": "Bundles padded with accessories",
+    "why_it_looks_good": "Everything in one box",
+    "why_it_isnt": "The Breville page upsells a $99.95 scale and a $109.95 tamper",
+    "instead": "Buy those separately and cheaper"
+   },
+   {
+    "trap": "Rocket Appartamento at premium",
+    "why_it_looks_good": "Beautiful and well reviewed",
+    "why_it_isnt": "Costs about $1,200 or more; a Profitec Go or Gaggia gets most of the cup quality for $700 less",
+    "instead": "Profitec Go or Gaggia"
+   }
+  ],
+  "tiers": [
+   {
+    "tier": "Budget \"espresso-style\" machines",
+    "price_range": "$60–$200",
+    "unit_price_range": "",
+    "who_its_for": "Those wanting the lowest sticker price",
+    "representative_brands": [
+     "Mr. Coffee",
+     "Gevi",
+     "Casabrews",
+     "De'Longhi Stilosa",
+     "Cuisinart EM-100"
+    ],
+    "verdict": "Expensive per year of life for what you get; watch for pressurized baskets. Stilosa ($79–149) is best because it's at least a pump machine."
+   },
+   {
+    "tier": "Entry semi-automatics",
+    "price_range": "$250–$500",
+    "unit_price_range": "",
+    "who_its_for": "Beginners wanting real espresso; need a separate grinder (add $70–$350)",
+    "representative_brands": [
+     "Breville Bambino",
+     "Breville Bambino Plus",
+     "De'Longhi Dedica Arte",
+     "Gaggia"
+    ],
+    "verdict": "Best value: Gaggia at $499 for durability, Bambino Plus at $400 for ease."
+   },
+   {
+    "tier": "Built-in grinder machines",
+    "price_range": "$500–$850",
+    "unit_price_range": "",
+    "who_its_for": "Buyers wanting convenience in one machine",
+    "representative_brands": [
+     "Breville Barista Express",
+     "Breville Barista Pro",
+     "Ninja Luxe",
+     "Calphalon Temp iQ",
+     "De'Longhi La Specialista"
+    ],
+    "verdict": "Best value: Barista Express at $500–550 on sale. Convenience, but a grinder you can't upgrade."
+   },
+   {
+    "tier": "Super-automatics",
+    "price_range": "$550–$2,000",
+    "unit_price_range": "",
+    "who_its_for": "Those who want convenience and won't touch a portafilter",
+    "representative_brands": [
+     "De'Longhi Magnifica Evo",
+     "Philips 3200",
+     "Jura"
+    ],
+    "verdict": "Convenience, not enthusiast-quality espresso."
+   },
+   {
+    "tier": "Enthusiast single-boiler and heat-exchanger machines",
+    "price_range": "$570–$2,200",
+    "unit_price_range": "",
+    "who_its_for": "Enthusiasts wanting temperature stability and build quality",
+    "representative_brands": [
+     "Lelit",
+     "Rancilio",
+     "Profitec",
+     "Rocket"
+    ],
+    "verdict": "Best value: Profitec Go (Wirecutter's top pick) if affordable; otherwise Lelit Anna at about $569."
+   },
+   {
+    "tier": "Manual and portable",
+    "price_range": "$39–$350",
+    "unit_price_range": "",
+    "who_its_for": "Those trying real espresso cheaply and willing to put in effort",
+    "representative_brands": [
+     "Flair",
+     "Wacaco",
+     "Bialetti"
+    ],
+    "verdict": "Cheap way to try real espresso, but needs a good grinder and a lot of effort. A moka pot is not espresso."
+   }
+  ],
+  "consensus": {
+   "expert_view": "Wirecutter names the Profitec Go best for new and skilled enthusiasts (single-boiler, about $1,060–$1,200). Serious Eats tested 42 machines and ranks 16; individual picks unavailable. Testers favor machines that are easy and consistent out of the box.",
+   "community_view": "r/espresso favors the Gaggia Classic Pro (Classic Pro E24 or Evo Pro) for long-term value: 58mm portafilter, 3-way solenoid valve for a dry puck, and a large modding and repair ecosystem. The Breville Bambino Plus is the usual easier, faster, auto-milk alternative.",
+   "where_they_disagree": "Experts favor easy, consistent machines; the community favors repairable, upgradeable machines and accepts a steeper learning curve. A Q Grader roundup says the Gaggia heats up slower than Breville's ThermoJet; its weak point is steam, though the Evo Pro wand reportedly improves it."
+  },
+  "price_segments": {
+   "dimension": "System type",
+   "why": "System type decides both price and whether you also need a separate grinder; capacity and boiler type matter less to a beginner.",
+   "segments": [
+    {
+     "label": "Manual and portable",
+     "price_low": 39,
+     "price_high": 350,
+     "typical_price": null,
+     "unit_price_range": "",
+     "what_you_get": "A cheap way to try real espresso (Flair, Picopresso, Nanopresso, Moka)",
+     "best_pick": "",
+     "watch_out": "Needs a good grinder and a lot of effort"
+    },
+    {
+     "label": "Budget espresso-style",
+     "price_low": 60,
+     "price_high": 200,
+     "typical_price": 120,
+     "unit_price_range": "",
+     "what_you_get": "Lowest sticker price (Mr. Coffee steam, Gevi, Casabrews, Stilosa, Cuisinart EM-100, store brands)",
+     "best_pick": "De'Longhi Stilosa EC260",
+     "watch_out": "Pressurized baskets; expensive per year of life"
+    },
+    {
+     "label": "Entry semi-automatic",
+     "price_low": 250,
+     "price_high": 500,
+     "typical_price": 400,
+     "unit_price_range": "",
+     "what_you_get": "Real semi-automatic espresso (Bambino, Bambino Plus, Dedica Arte, Gaggia)",
+     "best_pick": "Gaggia Classic Pro E24",
+     "watch_out": "Needs a grinder (add $70–$350)"
+    },
+    {
+     "label": "Built-in grinder",
+     "price_low": 500,
+     "price_high": 850,
+     "typical_price": 600,
+     "unit_price_range": "",
+     "what_you_get": "Convenience (Barista Express, Barista Pro, Ninja Luxe, Calphalon Temp iQ, La Specialista Arte/Opera)",
+     "best_pick": "Breville Barista Express",
+     "watch_out": "A grinder you can't upgrade"
+    },
+    {
+     "label": "Super-automatic",
+     "price_low": 550,
+     "price_high": 2000,
+     "typical_price": null,
+     "unit_price_range": "",
+     "what_you_get": "Convenience (Magnifica Evo, Philips 3200, Jura); typical about $600–$2,000",
+     "best_pick": "",
+     "watch_out": "Not enthusiast-quality espresso"
+    },
+    {
+     "label": "Enthusiast single-boiler and HX",
+     "price_low": 570,
+     "price_high": 2200,
+     "typical_price": null,
+     "unit_price_range": "",
+     "what_you_get": "Temperature stability and build quality (Lelit Anna, Rancilio Silvia, Profitec Go, Lelit Bianca, Rocket Appartamento)",
+     "best_pick": "Profitec Go",
+     "watch_out": "Price; the Lelit Anna at about $569 is the alternative"
+    }
+   ]
+  },
+  "brands": [
+   {
+    "brand": "Breville",
+    "positioning": "Mainstream/premium",
+    "summary": "Excellent ease of use and fast heat-up.",
+    "pros": [
+     "Polished design",
+     "Auto milk",
+     "Good support"
+    ],
+    "cons": [
+     "Plastic internals",
+     "Smaller 54mm portafilter on the Bambino",
+     "Built-in grinders can't be upgraded"
+    ],
+    "price_range": "$300–$1,000",
+    "best_for": "Beginners who want convenience",
+    "verdict": "Best convenience per dollar, shorter life. Often discounted, so wait for a sale."
+   },
+   {
+    "brand": "De'Longhi",
+    "positioning": "Budget to premium",
+    "summary": "Huge range with low price points and slim designs.",
+    "pros": [
+     "Low price points",
+     "Slim designs"
+    ],
+    "cons": [
+     "Pressurized baskets on cheaper models",
+     "Weaker steam",
+     "Shorter life"
+    ],
+    "price_range": "$120–$700",
+    "best_for": "Tight counters (Dedica Arte)",
+    "verdict": "Skip the Stilosa. The Dedica Arte is only for tight counters."
+   },
+   {
+    "brand": "Gaggia",
+    "positioning": "Enthusiast entry",
+    "summary": "Italian-built with commercial-style parts.",
+    "pros": [
+     "Repairable",
+     "Big mod community",
+     "58mm portafilter"
+    ],
+    "cons": [
+     "Slow heat-up",
+     "Modest steam",
+     "No PID stock"
+    ],
+    "price_range": "$410–$550",
+    "best_for": "Value-maximizing buyers wanting longevity",
+    "verdict": "The value-maximizer's default."
+   },
+   {
+    "brand": "Philips",
+    "positioning": "Mainstream super-automatic",
+    "summary": "Super-automatics that are easy but not enthusiast espresso.",
+    "pros": [
+     "Easy to use"
+    ],
+    "cons": [
+     "Not enthusiast espresso"
+    ],
+    "price_range": "$500–$900",
+    "best_for": "Convenience seekers",
+    "verdict": ""
+   },
+   {
+    "brand": "Jura",
+    "positioning": "Luxury super-automatic",
+    "summary": "Reliable and expensive.",
+    "pros": [
+     "Reliable"
+    ],
+    "cons": [
+     "Expensive",
+     "Expensive repairs"
+    ],
+    "price_range": "$1,000–$3,000+",
+    "best_for": "Buyers who won't touch a portafilter",
+    "verdict": "Pay for convenience, not espresso quality."
+   },
+   {
+    "brand": "Mr. Coffee, Cuisinart, Gevi, Casabrews, Ninja, Calphalon",
+    "positioning": "Budget and appliance brands",
+    "summary": "Ninja and Calphalon grinders are all-in-ones with less enthusiast support.",
+    "pros": [],
+    "cons": [
+     "Short life",
+     "Less enthusiast support"
+    ],
+    "price_range": "",
+    "best_for": "Those wanting one appliance (Ninja)",
+    "verdict": "Avoid, except the Ninja if you want one appliance."
+   },
+   {
+    "brand": "Lelit",
+    "positioning": "Enthusiast",
+    "summary": "Italian maker; Anna has PID and a pressure gauge.",
+    "pros": [
+     "PID and pressure gauge on the Anna"
+    ],
+    "cons": [
+     "Higher price for the same Gaggia-class boiler"
+    ],
+    "price_range": "$570–$2,000",
+    "best_for": "Enthusiasts wanting PID in an entry machine",
+    "verdict": "Best alternative to the Profitec Go: Anna at about $569."
+   },
+   {
+    "brand": "Rancilio",
+    "positioning": "Enthusiast",
+    "summary": "The Silvia is a classic and durable.",
+    "pros": [
+     "Classic",
+     "Durable"
+    ],
+    "cons": [
+     "Pricey at about $845 for a machine without PID"
+    ],
+    "price_range": "",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Profitec",
+    "positioning": "Enthusiast, German",
+    "summary": "Wirecutter's top pick.",
+    "pros": [
+     "Build quality",
+     "Temperature stability"
+    ],
+    "cons": [
+     "Price"
+    ],
+    "price_range": "$1,059–$2,000+",
+    "best_for": "Buyers stepping up from entry machines",
+    "verdict": "Best-of-class value-adjusted; rarely discounts, so buy whenever."
+   },
+   {
+    "brand": "Rocket Espresso",
+    "positioning": "Premium Italian (Milan)",
+    "summary": "Handmade prosumer machines, well regarded for build quality, looks and reliability. Often compared with Profitec, Lelit and ECM.",
+    "pros": [
+     "Durable, repairable with common E61 parts",
+     "Good dealer support and parts supply",
+     "Strong resale value"
+    ],
+    "cons": [
+     "High prices for what you get in the cup",
+     "Entry models have no PID",
+     "Few discounts"
+    ],
+    "price_range": "~$1,800–$3,500+",
+    "best_for": "Enthusiasts who want design and are willing to pay",
+    "verdict": "Great machines, but better money spent on a Gaggia plus grinder or the Profitec Go. Skip unless design matters."
+   },
+   {
+    "brand": "Flair and Wacaco",
+    "positioning": "Manual",
+    "summary": "Cheap entry to real espresso.",
+    "pros": [
+     "Cheap entry to real espresso"
+    ],
+    "cons": [
+     "Slow",
+     "Hands-on",
+     "Needs a good grinder"
+    ],
+    "price_range": "$39–$350",
+    "best_for": "Trying real espresso cheaply",
+    "verdict": ""
+   },
+   {
+    "brand": "Bialetti",
+    "positioning": "Stovetop moka",
+    "summary": "A moka pot is not espresso.",
+    "pros": [],
+    "cons": [
+     "Not true espresso"
+    ],
+    "price_range": "",
+    "best_for": "",
+    "verdict": "Excluded from comparison."
+   },
+   {
+    "brand": "Amazon, Walmart and Target store brands",
+    "positioning": "Store brand",
+    "summary": "Steam units.",
+    "pros": [],
+    "cons": [
+     "Steam-driven, no real espresso"
+    ],
+    "price_range": "",
+    "best_for": "",
+    "verdict": "Skip."
+   }
+  ],
+  "products": [
+   {
+    "name": "Breville Bambino Plus",
+    "brand": "Breville",
+    "tier": "Budget pick",
+    "segment": "Entry semi-automatics",
+    "price_basis": "seen",
+    "street_price": 399.95,
+    "pack_size": 1,
+    "unit_price": 399.95,
+    "quality_score": 68,
+    "value_score": 80,
+    "historical_low": null,
+    "usual_low": 350,
+    "usual_high": 500,
+    "typical_sale": "Listed at $499.95; $350–400 appears typical. Black Friday is the likeliest path to $349.",
+    "buy_under": 349,
+    "where_to_buy": [
+     "breville.com"
+    ],
+    "pros": [
+     "Auto-milk wand",
+     "Fast heat-up",
+     "Includes coffee bean coupon"
+    ],
+    "cons": [
+     "Shorter life (~6 years est.)",
+     "54mm portafilter",
+     "Needs a separate grinder"
+    ],
+    "best_for": "Beginners who want ease and speed with milk drinks"
+   },
+   {
+    "name": "Breville Bambino",
+    "brand": "Breville",
+    "tier": "Entry",
+    "segment": "Entry semi-automatics",
+    "price_basis": "estimate",
+    "street_price": 299.95,
+    "pack_size": 1,
+    "unit_price": 299.95,
+    "quality_score": 60,
+    "value_score": 68,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": 249,
+    "where_to_buy": [
+     "breville.com"
+    ],
+    "pros": [
+     "Compact",
+     "Fast heat-up",
+     "About $100 less than Bambino Plus"
+    ],
+    "cons": [
+     "Manual steam wand",
+     "54mm portafilter",
+     "Price not confirmed"
+    ],
+    "best_for": "Tight budgets wanting a Breville"
+   },
+   {
+    "name": "Breville Barista Express",
+    "brand": "Breville",
+    "tier": "Built-in grinder",
+    "segment": "Built-in grinder machines",
+    "price_basis": "estimate",
+    "street_price": 550,
+    "pack_size": 1,
+    "unit_price": 550,
+    "quality_score": 66,
+    "value_score": 62,
+    "historical_low": 500,
+    "usual_low": 549,
+    "usual_high": 699,
+    "typical_sale": "$500 record low on Amazon at Black Friday 2026 (from $700); $550 in a holiday encore. Regular $699.95.",
+    "buy_under": 500,
+    "where_to_buy": [
+     "Amazon"
+    ],
+    "pros": [
+     "All-in-one convenience",
+     "Better community support than Ninja or Calphalon"
+    ],
+    "cons": [
+     "Grinder can't be upgraded",
+     "One failure takes out the whole machine"
+    ],
+    "best_for": "Buyers wanting one appliance, only on sale near $500"
+   },
+   {
+    "name": "Breville Barista Pro",
+    "brand": "Breville",
+    "tier": "Built-in grinder",
+    "segment": "Built-in grinder machines",
+    "price_basis": "estimate",
+    "street_price": 849.95,
+    "pack_size": 1,
+    "unit_price": 849.95,
+    "quality_score": 70,
+    "value_score": 42,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": 699,
+    "where_to_buy": [
+     "breville.com"
+    ],
+    "pros": [
+     "Built-in grinder",
+     "Fast heat-up"
+    ],
+    "cons": [
+     "Grinder can't be upgraded",
+     "List price est."
+    ],
+    "best_for": "Convenience buyers who find it near $699"
+   },
+   {
+    "name": "Breville Barista Touch / Touch Impress",
+    "brand": "Breville",
+    "tier": "Built-in grinder",
+    "segment": "Built-in grinder machines",
+    "price_basis": "unknown",
+    "street_price": null,
+    "pack_size": null,
+    "unit_price": null,
+    "quality_score": 68,
+    "value_score": 40,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Built-in grinder"
+    ],
+    "cons": [
+     "Price not found"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "De'Longhi Stilosa EC260",
+    "brand": "De'Longhi",
+    "tier": "Budget",
+    "segment": "Budget espresso-style machines",
+    "price_basis": "estimate",
+    "street_price": 130,
+    "pack_size": 1,
+    "unit_price": 130,
+    "quality_score": 28,
+    "value_score": 25,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Review snippet range $79–149.",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Low sticker price",
+     "Real pump machine"
+    ],
+    "cons": [
+     "Pressurized baskets cap shot quality",
+     "Plastic parts",
+     "2–4 year life"
+    ],
+    "best_for": "Best of the budget segment, but still skip"
+   },
+   {
+    "name": "De'Longhi Dedica Arte EC885",
+    "brand": "De'Longhi",
+    "tier": "Entry",
+    "segment": "Entry semi-automatics",
+    "price_basis": "estimate",
+    "street_price": 283,
+    "pack_size": 1,
+    "unit_price": 283,
+    "quality_score": 52,
+    "value_score": 55,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "About $283 list (espresso.compare), about $300 (another snippet).",
+    "buy_under": 250,
+    "where_to_buy": [],
+    "pros": [
+     "Slim design",
+     "Low price"
+    ],
+    "cons": [
+     "Weaker steam",
+     "Shorter life"
+    ],
+    "best_for": "Tight counters"
+   },
+   {
+    "name": "De'Longhi Dedica Deluxe EC685M",
+    "brand": "De'Longhi",
+    "tier": "Entry",
+    "segment": "",
+    "price_basis": "unknown",
+    "street_price": null,
+    "pack_size": null,
+    "unit_price": null,
+    "quality_score": 50,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Slim design"
+    ],
+    "cons": [
+     "Price not found"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "De'Longhi La Specialista Arte",
+    "brand": "De'Longhi",
+    "tier": "Built-in grinder",
+    "segment": "Built-in grinder machines",
+    "price_basis": "estimate",
+    "street_price": 573,
+    "pack_size": 1,
+    "unit_price": 573,
+    "quality_score": 62,
+    "value_score": 45,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "About $573 list (snippet).",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Built-in grinder"
+    ],
+    "cons": [
+     "Grinder can't be upgraded"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "De'Longhi La Specialista Opera",
+    "brand": "De'Longhi",
+    "tier": "Built-in grinder",
+    "segment": "Built-in grinder machines",
+    "price_basis": "unknown",
+    "street_price": null,
+    "pack_size": null,
+    "unit_price": null,
+    "quality_score": 65,
+    "value_score": 38,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Est. $650–700; not confirmed.",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Built-in grinder"
+    ],
+    "cons": [
+     "Costs more than Arte"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "De'Longhi Magnifica Evo",
+    "brand": "De'Longhi",
+    "tier": "Super-automatic",
+    "segment": "Super-automatics",
+    "price_basis": "estimate",
+    "street_price": 549.95,
+    "pack_size": 1,
+    "unit_price": 549.95,
+    "quality_score": 45,
+    "value_score": 35,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Push-button convenience"
+    ],
+    "cons": [
+     "Not enthusiast-quality espresso"
+    ],
+    "best_for": "Those who won't touch a portafilter"
+   },
+   {
+    "name": "Gaggia Classic Pro E24",
+    "brand": "Gaggia",
+    "tier": "Best value",
+    "segment": "Entry semi-automatics",
+    "price_basis": "seen",
+    "street_price": 499,
+    "pack_size": 1,
+    "unit_price": 499,
+    "quality_score": 78,
+    "value_score": 95,
+    "historical_low": null,
+    "usual_low": 410,
+    "usual_high": 549,
+    "typical_sale": "Rarely deeply discounted; regular $549, sale $499. Black Friday/Cyber Monday likeliest to reach $449.",
+    "buy_under": 449,
+    "where_to_buy": [
+     "Whole Latte Love"
+    ],
+    "pros": [
+     "58mm portafilter",
+     "3-way solenoid valve",
+     "Big mod and repair community",
+     "10–15+ year life",
+     "2-year parts and labor warranty at Whole Latte Love"
+    ],
+    "cons": [
+     "Slow heat-up",
+     "Modest steam",
+     "No PID stock",
+     "Needs $150–350 grinder"
+    ],
+    "best_for": "Most readers; value maximizers"
+   },
+   {
+    "name": "Gaggia MDF grinder bundle",
+    "brand": "Gaggia",
+    "tier": "Grinder",
+    "segment": "",
+    "price_basis": "seen",
+    "street_price": 349,
+    "pack_size": 1,
+    "unit_price": 349,
+    "quality_score": 60,
+    "value_score": 60,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Bundle price $349, was $449, at Whole Latte Love.",
+    "buy_under": null,
+    "where_to_buy": [
+     "Whole Latte Love"
+    ],
+    "pros": [
+     "Matched grinder for the Gaggia"
+    ],
+    "cons": [
+     "Sold as a bundle"
+    ],
+    "best_for": "Best-value build with the Classic Pro E24"
+   },
+   {
+    "name": "Philips 3200 LatteGo",
+    "brand": "Philips",
+    "tier": "Super-automatic",
+    "segment": "Super-automatics",
+    "price_basis": "estimate",
+    "street_price": 599.99,
+    "pack_size": 1,
+    "unit_price": 599.99,
+    "quality_score": 45,
+    "value_score": 33,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Easy to use"
+    ],
+    "cons": [
+     "Not enthusiast espresso"
+    ],
+    "best_for": "Convenience-first buyers"
+   },
+   {
+    "name": "Jura E8",
+    "brand": "Jura",
+    "tier": "Premium super-automatic",
+    "segment": "Super-automatics",
+    "price_basis": "estimate",
+    "street_price": 1999,
+    "pack_size": 1,
+    "unit_price": 1999,
+    "quality_score": 55,
+    "value_score": 10,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Reliable",
+     "Convenient"
+    ],
+    "cons": [
+     "Pay for convenience, not espresso quality",
+     "Expensive repairs"
+    ],
+    "best_for": "Only those who won't touch a portafilter"
+   },
+   {
+    "name": "Jura ENA 4",
+    "brand": "Jura",
+    "tier": "Super-automatic",
+    "segment": "Super-automatics",
+    "price_basis": "unknown",
+    "street_price": null,
+    "pack_size": null,
+    "unit_price": null,
+    "quality_score": 48,
+    "value_score": 20,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Est. $900–1,000; not confirmed.",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Cheaper Jura"
+    ],
+    "cons": [
+     "Convenience over quality"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Mr. Coffee BVMC-ECM",
+    "brand": "Mr. Coffee",
+    "tier": "Budget",
+    "segment": "Budget espresso-style machines",
+    "price_basis": "estimate",
+    "street_price": 79.99,
+    "pack_size": 1,
+    "unit_price": 79.99,
+    "quality_score": 12,
+    "value_score": 10,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Very cheap"
+    ],
+    "cons": [
+     "Steam-driven, can't reach real espresso pressure",
+     "2–4 year life"
+    ],
+    "best_for": "Avoid"
+   },
+   {
+    "name": "Cuisinart EM-100",
+    "brand": "Cuisinart",
+    "tier": "Budget",
+    "segment": "Budget espresso-style machines",
+    "price_basis": "estimate",
+    "street_price": 149.95,
+    "pack_size": 1,
+    "unit_price": 149.95,
+    "quality_score": 25,
+    "value_score": 15,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Low price"
+    ],
+    "cons": [
+     "Pressurized baskets",
+     "Short life"
+    ],
+    "best_for": "Avoid"
+   },
+   {
+    "name": "Calphalon Temp iQ",
+    "brand": "Calphalon",
+    "tier": "Built-in grinder",
+    "segment": "Built-in grinder machines",
+    "price_basis": "estimate",
+    "street_price": 599.99,
+    "pack_size": 1,
+    "unit_price": 599.99,
+    "quality_score": 50,
+    "value_score": 30,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "All-in-one"
+    ],
+    "cons": [
+     "Costs nearly as much as Barista Express",
+     "Less community support"
+    ],
+    "best_for": "Avoid"
+   },
+   {
+    "name": "Gevi 20 bar",
+    "brand": "Gevi",
+    "tier": "Budget",
+    "segment": "Budget espresso-style machines",
+    "price_basis": "estimate",
+    "street_price": 119.99,
+    "pack_size": 1,
+    "unit_price": 119.99,
+    "quality_score": 22,
+    "value_score": 14,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Low price"
+    ],
+    "cons": [
+     "Pressurized baskets",
+     "Plastic parts",
+     "2–4 year life"
+    ],
+    "best_for": "Avoid"
+   },
+   {
+    "name": "Casabrews CM5418 / 3700",
+    "brand": "Casabrews",
+    "tier": "Budget",
+    "segment": "Budget espresso-style machines",
+    "price_basis": "estimate",
+    "street_price": 149.99,
+    "pack_size": 1,
+    "unit_price": 149.99,
+    "quality_score": 22,
+    "value_score": 14,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Low price"
+    ],
+    "cons": [
+     "Pressurized baskets",
+     "Plastic parts",
+     "2–4 year life"
+    ],
+    "best_for": "Avoid"
+   },
+   {
+    "name": "Ninja Luxe Café Premier",
+    "brand": "Ninja",
+    "tier": "Built-in grinder",
+    "segment": "Built-in grinder machines",
+    "price_basis": "estimate",
+    "street_price": 500,
+    "pack_size": 1,
+    "unit_price": 500,
+    "quality_score": 48,
+    "value_score": 32,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "One appliance"
+    ],
+    "cons": [
+     "Costs nearly as much as Barista Express",
+     "Less enthusiast support"
+    ],
+    "best_for": "Only if you want one appliance"
+   },
+   {
+    "name": "Lelit Anna",
+    "brand": "Lelit",
+    "tier": "Enthusiast entry",
+    "segment": "Enthusiast single-boiler and heat-exchanger machines",
+    "price_basis": "estimate",
+    "street_price": 569,
+    "pack_size": 1,
+    "unit_price": 569,
+    "quality_score": 72,
+    "value_score": 68,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Rarely discounted. PID version is $699.",
+    "buy_under": 549,
+    "where_to_buy": [],
+    "pros": [
+     "PID and pressure gauge",
+     "Repairable"
+    ],
+    "cons": [
+     "Higher price for Gaggia-class boiler"
+    ],
+    "best_for": "Enthusiast step-up if Profitec Go is out of reach"
+   },
+   {
+    "name": "Lelit Bianca",
+    "brand": "Lelit",
+    "tier": "Premium enthusiast",
+    "segment": "Enthusiast single-boiler and heat-exchanger machines",
+    "price_basis": "estimate",
+    "street_price": 2000,
+    "pack_size": 1,
+    "unit_price": 2000,
+    "quality_score": 88,
+    "value_score": 25,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Price not found; ~$2,000 est.",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Dual boiler",
+     "Brew and steam together"
+    ],
+    "cons": [
+     "Different price tier"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Rancilio Silvia",
+    "brand": "Rancilio",
+    "tier": "Enthusiast",
+    "segment": "Enthusiast single-boiler and heat-exchanger machines",
+    "price_basis": "estimate",
+    "street_price": 845,
+    "pack_size": 1,
+    "unit_price": 845,
+    "quality_score": 72,
+    "value_score": 38,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Classic and durable"
+    ],
+    "cons": [
+     "Pricey with no PID"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Rocket Appartamento",
+    "brand": "Rocket",
+    "tier": "Premium enthusiast",
+    "segment": "Enthusiast single-boiler and heat-exchanger machines",
+    "price_basis": "estimate",
+    "street_price": 2199,
+    "pack_size": 1,
+    "unit_price": 2199,
+    "quality_score": 86,
+    "value_score": 18,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Rarely discounts; wait for a dealer promotion. A comparison snippet implied ~$1,200, so confirm the live price.",
+    "buy_under": 1799,
+    "where_to_buy": [
+     "Whole Latte Love",
+     "Seattle Coffee Gear",
+     "Clive Coffee",
+     "Espresso Outlet",
+     "Prima Coffee"
+    ],
+    "pros": [
+     "Brews and steams at once",
+     "Standard E61 parts",
+     "Compact and good looking"
+    ],
+    "cons": [
+     "2–4x the cost of Gaggia or Bambino Plus",
+     "No PID, needs temperature surfing",
+     "Slow heat-up",
+     "Needs $350+ grinder"
+    ],
+    "best_for": "Enthusiasts paying for looks; not value-first shoppers"
+   },
+   {
+    "name": "Profitec Go",
+    "brand": "Profitec",
+    "tier": "Best of class",
+    "segment": "Enthusiast single-boiler and heat-exchanger machines",
+    "price_basis": "estimate",
+    "street_price": 1059,
+    "pack_size": 1,
+    "unit_price": 1059,
+    "quality_score": 90,
+    "value_score": 80,
+    "historical_low": null,
+    "usual_low": 1059,
+    "usual_high": 1199,
+    "typical_sale": "Never discounts much; buy whenever. $1,099 MSRP; $1,059 and $1,199 at aggregators.",
+    "buy_under": 1059,
+    "where_to_buy": [],
+    "pros": [
+     "Wirecutter top pick",
+     "Build quality",
+     "Temperature stability",
+     "15+ year life"
+    ],
+    "cons": [
+     "Price",
+     "No simultaneous brew and steam",
+     "Needs $350–450 grinder"
+    ],
+    "best_for": "Buyers who can afford a step up"
+   },
+   {
+    "name": "Flair 58 / Neo Flex",
+    "brand": "Flair",
+    "tier": "Manual",
+    "segment": "Manual and portable",
+    "price_basis": "estimate",
+    "street_price": 349,
+    "pack_size": 1,
+    "unit_price": 349,
+    "quality_score": 55,
+    "value_score": 45,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Cheap entry to real espresso"
+    ],
+    "cons": [
+     "Slow and hands-on",
+     "Needs a good grinder"
+    ],
+    "best_for": "Hobbyists willing to put in effort"
+   },
+   {
+    "name": "Wacaco Picopresso",
+    "brand": "Wacaco",
+    "tier": "Portable",
+    "segment": "Manual and portable",
+    "price_basis": "estimate",
+    "street_price": 129,
+    "pack_size": 1,
+    "unit_price": 129,
+    "quality_score": 45,
+    "value_score": 42,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Cheap",
+     "Portable"
+    ],
+    "cons": [
+     "Slow and hands-on",
+     "Needs a good grinder"
+    ],
+    "best_for": "Travel and trying real espresso"
+   },
+   {
+    "name": "Wacaco Nanopresso",
+    "brand": "Wacaco",
+    "tier": "Portable",
+    "segment": "Manual and portable",
+    "price_basis": "unknown",
+    "street_price": null,
+    "pack_size": null,
+    "unit_price": null,
+    "quality_score": 35,
+    "value_score": 35,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Est. $65–80.",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Very cheap",
+     "Portable"
+    ],
+    "cons": [
+     "Hands-on",
+     "Needs a good grinder"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Bialetti Moka Express",
+    "brand": "Bialetti",
+    "tier": "Moka pot",
+    "segment": "Manual and portable",
+    "price_basis": "estimate",
+    "street_price": 39.99,
+    "pack_size": 1,
+    "unit_price": 39.99,
+    "quality_score": 15,
+    "value_score": 20,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Very cheap"
+    ],
+    "cons": [
+     "Stovetop brewer, not true espresso"
+    ],
+    "best_for": "Excluded from comparison"
+   },
+   {
+    "name": "Amazon Basics / Mainstays / Made By Design steam machine",
+    "brand": "Amazon, Walmart and Target store brands",
+    "tier": "Steam toy",
+    "segment": "Budget espresso-style machines",
+    "price_basis": "estimate",
+    "street_price": 59.99,
+    "pack_size": 1,
+    "unit_price": 59.99,
+    "quality_score": 5,
+    "value_score": 5,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Cheap"
+    ],
+    "cons": [
+     "Steam-driven, no real espresso"
+    ],
+    "best_for": "Skip"
+   },
+   {
+    "name": "1Zpresso JX-Pro hand grinder",
+    "brand": "1Zpresso",
+    "tier": "Grinder",
+    "segment": "",
+    "price_basis": "estimate",
+    "street_price": 170,
+    "pack_size": 1,
+    "unit_price": 170,
+    "quality_score": 65,
+    "value_score": 60,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Price from a snippet.",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Pairs with the Bambino Plus on the cheapest path"
+    ],
+    "cons": [
+     "Slow"
+    ],
+    "best_for": "Budget grinder for a Bambino Plus"
+   },
+   {
+    "name": "Timemore C2 hand grinder",
+    "brand": "Timemore",
+    "tier": "Grinder",
+    "segment": "",
+    "price_basis": "estimate",
+    "street_price": 69,
+    "pack_size": 1,
+    "unit_price": 69,
+    "quality_score": 45,
+    "value_score": 55,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Cheap"
+    ],
+    "cons": [
+     "Slow"
+    ],
+    "best_for": "Pairing with a Gaggia on a budget"
+   }
+  ],
+  "deal_intelligence": {
+   "volatility": "Varies by brand. Breville discounts often, Gaggia rarely, and Profitec, Lelit and Rocket rarely or never. Deep-sale history was seen only through snippets.",
+   "sale_cadence": [
+    {
+     "event": "Black Friday / Cyber Monday",
+     "timing": "Late November",
+     "typical_depth": "Barista Express fell to $500 from $700 (record low); Bambino Plus and Gaggia most likely to reach $349 and $449"
+    },
+    {
+     "event": "Holiday encore",
+     "timing": "December",
+     "typical_depth": "Barista Express ~$550"
+    },
+    {
+     "event": "Breville direct sale",
+     "timing": "Periodic",
+     "typical_depth": "Bambino Plus $399.95 from $499.95 (20% off)"
+    },
+    {
+     "event": "Retailer sale",
+     "timing": "Periodic",
+     "typical_depth": "Gaggia Classic Pro E24 $499 from $549 (about 9% off)"
+    },
+    {
+     "event": "Dealer promotion",
+     "timing": "Occasional",
+     "typical_depth": "Rocket rarely discounts; Profitec Go never much"
+    }
+   ],
+   "best_time_to_buy": "Black Friday and Cyber Monday for the Gaggia and Bambino Plus; Profitec Go and Lelit Anna can be bought whenever.",
+   "patience_payoff": "Modest. Waiting could save ~$50 on the Gaggia (to $449) and ~$50 on the Bambino Plus (to $349); no gain on the Profitec Go.",
+   "discount_honesty": "Bambino Plus 'was' price of $499.95 is list, with $350–400 typical in snippets, so the real saving is smaller. Gaggia regular $549 versus usual range of about $410–549."
+  },
+  "purchase_paths": [
+   {
+    "name": "Cheapest path that isn't a mistake",
+    "goal": "Real espresso system at the lowest sensible cost",
+    "total_cost": 569.95,
+    "items": [
+     {
+      "item": "Breville Bambino Plus",
+      "price": 399.95,
+      "why": "Auto-milk, fast heat-up (seen on breville.com)"
+     },
+     {
+      "item": "1Zpresso JX-Pro hand grinder",
+      "price": 170,
+      "why": "Fine, stepped grinding (snippet price, about $170)"
+     }
+    ],
+    "rationale": "Cheapest working system that avoids pressurized baskets and weak grinders.",
+    "tradeoff": "Gives up long-term repairability, and the hand grinder is slow. Alternative: Gaggia $499 plus Timemore C2 ~$69 (about $570) lasts longer but gives up speed and auto milk."
+   },
+   {
+    "name": "Best-value build",
+    "goal": "Maximum value per year of life",
+    "total_cost": 848,
+    "items": [
+     {
+      "item": "Gaggia Classic Pro E24",
+      "price": 499,
+      "why": "Seen at Whole Latte Love"
+     },
+     {
+      "item": "Gaggia MDF grinder",
+      "price": 349,
+      "why": "Bundle price seen"
+     }
+    ],
+    "rationale": "Repairable machine with matched grinder; the best value on the brief's math.",
+    "tradeoff": "Gives up PID and fast heat-up. Add a $30–50 PID kit later if wanted."
+   },
+   {
+    "name": "No-compromise build",
+    "goal": "Best cup stability and build quality",
+    "total_cost": null,
+    "items": [
+     {
+      "item": "Profitec Go",
+      "price": 1059,
+      "why": "Wirecutter top pick, 15+ year life"
+     },
+     {
+      "item": "Electric grinder",
+      "price": null,
+      "why": "Budget $350–450"
+     }
+    ],
+    "rationale": "About $1,500–1,600 in total for stable temperature and build quality.",
+    "tradeoff": "Gives up simultaneous brew and steam. For that, go to a heat exchanger like the Rocket."
+   }
+  ],
+  "deals_found": [
+   {
+    "product": "Breville Bambino Plus",
+    "retailer": "breville.com",
+    "price": 399.95,
+    "pack_size": 1,
+    "url": "https://www.breville.com/en-us/product/bes500",
+    "note": "Was $499.95; includes 2 free bags of coffee and 25% off further beans, no subscription required"
+   },
+   {
+    "product": "Gaggia Classic Pro E24",
+    "retailer": "Whole Latte Love",
+    "price": 499,
+    "pack_size": 1,
+    "url": "https://www.wholelattelove.com/products/gaggia-classic-e24",
+    "note": "Regular $549; includes 2-year parts and labor warranty; MDF grinder bundle $349 (was $449)"
+   },
+   {
+    "product": "Breville Barista Express",
+    "retailer": "Amazon",
+    "price": 550,
+    "pack_size": 1,
+    "url": "",
+    "note": "Holiday encore price from a Gizmodo snippet; not confirmed live today"
+   },
+   {
+    "product": "Breville Barista Express",
+    "retailer": "Amazon",
+    "price": 500,
+    "pack_size": 1,
+    "url": "",
+    "note": "Record-low Black Friday price from a snippet; not confirmed live today"
+   }
+  ],
+  "caveats": [
+   "Amazon, Target and Costco block automated reading and one Serious Eats page failed to load, so only a few prices are confirmed. Check live prices before buying.",
+   "Most prices are search-snippet figures or estimates (~).",
+   "Rocket Appartamento price conflicts: a snippet implied ~$1,200, while ~$2,199 is the more typical list figure. Confirm live.",
+   "Lifespans and shot-quality factors are judgments, not test results.",
+   "Barista Express $500 and $550 prices are not confirmed live.",
+   "Profitec Go best price came from a comparison site; retailer not confirmed.",
+   "One snippet listed Gaggia at $522.50–1,049 across 19 stores, some used.",
+   "Bambino and Barista Pro prices are estimates and unconfirmed.",
+   "Serious Eats' individual picks could not be read.",
+   "Lelit Bianca price not found; ~$2,000 is an estimate.",
+   "No separate grinder was in the original map, but a grinder is half the purchase for a semi-automatic."
+  ],
+  "sources": [
+   {
+    "title": "Breville Bambino Plus product page",
+    "url": "https://www.breville.com/en-us/product/bes500"
+   },
+   {
+    "title": "Whole Latte Love Gaggia Classic Pro E24",
+    "url": "https://www.wholelattelove.com/products/gaggia-classic-e24"
+   }
+  ],
+  "price_source": "live",
+  "coverage": {
+   "brands": [
+    {
+     "brand": "Breville",
+     "segment": "mainstream",
+     "status": "seen"
+    },
+    {
+     "brand": "De'Longhi",
+     "segment": "budget",
+     "status": "estimate"
+    },
+    {
+     "brand": "Gaggia",
+     "segment": "enthusiast",
+     "status": "seen"
+    },
+    {
+     "brand": "Philips",
+     "segment": "mainstream",
+     "status": "estimate"
+    },
+    {
+     "brand": "Jura",
+     "segment": "premium",
+     "status": "estimate"
+    },
+    {
+     "brand": "Mr. Coffee",
+     "segment": "budget",
+     "status": "estimate"
+    },
+    {
+     "brand": "Cuisinart",
+     "segment": "mainstream",
+     "status": "estimate"
+    },
+    {
+     "brand": "Calphalon",
+     "segment": "mainstream",
+     "status": "estimate"
+    },
+    {
+     "brand": "Gevi",
+     "segment": "budget",
+     "status": "estimate"
+    },
+    {
+     "brand": "CASABREWS",
+     "segment": "budget",
+     "status": "estimate"
+    },
+    {
+     "brand": "Ninja",
+     "segment": "mainstream",
+     "status": "estimate"
+    },
+    {
+     "brand": "Lelit",
+     "segment": "enthusiast",
+     "status": "estimate"
+    },
+    {
+     "brand": "Rancilio",
+     "segment": "enthusiast",
+     "status": "estimate"
+    },
+    {
+     "brand": "Rocket Espresso",
+     "segment": "premium",
+     "status": "missing"
+    },
+    {
+     "brand": "Profitec",
+     "segment": "enthusiast",
+     "status": "estimate"
+    },
+    {
+     "brand": "Flair",
+     "segment": "eco/niche",
+     "status": "estimate"
+    },
+    {
+     "brand": "Wacaco",
+     "segment": "eco/niche",
+     "status": "estimate"
+    },
+    {
+     "brand": "Bialetti",
+     "segment": "eco/niche",
+     "status": "estimate"
+    },
+    {
+     "brand": "Amazon Basics / Walmart Mainstays / Target Made By Design",
+     "segment": "store brand",
+     "status": "estimate"
+    }
+   ],
+   "found_in_research": [
+    "Amazon, Walmart and Target store brands",
+    "1Zpresso",
+    "Timemore"
+   ],
+   "added_in_check": [
+    "Rocket Espresso"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1703 @@
+{
+ "expertise": "intermediate",
+ "saved_at": "2026-12-10T18:08:08.549Z",
+ "report": {
+  "generated_at": "2026-12-10",
+  "category": "Golf balls",
+  "scope": "New and used balls for regular play, bought by the dozen or 2-dozen, for the serious hobbyist (roughly 8–15 handicap, 90–105 mph driver). Beginners and pros should deviate in places.",
+  "primer": {
+   "what_it_is": "A consumable that lasts until you lose it or the cover scuffs, about 3–6 rounds if not lost. Buyers range from beginners to tour pros.",
+   "must_haves": [
+    {
+     "feature": "USGA/R&A conforming listing",
+     "why": "Without it the ball is illegal in competition."
+    },
+    {
+     "feature": "Cover type that matches your game",
+     "why": "Urethane gives wedge and green spin. Surlyn/ionomer is cheaper, more durable and spins less."
+    },
+    {
+     "feature": "Compression matched to swing speed",
+     "why": "Firm tour balls under about 95 mph driver speed give up distance and feel."
+    },
+    {
+     "feature": "Consistent manufacturing",
+     "why": "Off-center cores make cheap balls feel random on putts."
+    }
+   ],
+   "premium_features": [
+    {
+     "feature": "Four- or five-layer construction (TP5, Pro V1x, Tour B X)",
+     "why": "Slightly better driver/iron spin split for fast swingers."
+    },
+    {
+     "feature": "Fitted or stage models (Pro V1 vs V1x, Tour B X vs XS)",
+     "why": "Buys a better launch and spin match, not raw quality."
+    },
+    {
+     "feature": "Alignment and personalisation features",
+     "why": "Cosmetic only."
+    }
+   ],
+   "avoid": [
+    {
+     "thing": "Unbranded \"AAAAA\" lake balls of unknown vintage",
+     "why": "The grade is not standardised and model mixes vary."
+    },
+    {
+     "thing": "Used balls sold without a model name",
+     "why": "You can't tell what you're getting."
+    },
+    {
+     "thing": "Prior-generation or \"refinished\" balls sold as new",
+     "why": "They are repainted, previously played balls."
+    },
+    {
+     "thing": "Tour-level urethane balls if you lose 5+ per round",
+     "why": "Loss, not durability, drives your cost."
+    }
+   ]
+  },
+  "verdict": {
+   "headline": "Buy the Kirkland Performance+ 2-dozen in a Costco warehouse, about $30; skip it if you need spin around the greens.",
+   "signal": "BUY_NOW",
+   "confidence": "Medium. Prices for the main picks were seen in November and December 2026; many others are estimates.",
+   "reasoning": "Kirkland is a real urethane ball at about $1.25 per ball in the warehouse, under its $34.99 buy-under. In MyGolfSpy's 2026 robot test it drove much like pricier balls but spun around the greens like cheaper ones. If your short game needs spin, the Maxfli Tour at $39.99 matched the top premium balls.",
+   "price_watch_summary": "Kirkland is about $29.99 in the warehouse or $39.99 shipped. Pro V1 is $53 with Titleist's $5-off offer until Jan 2, down from $58. Amazon Basics Core Soft is at its $14.49 target."
+  },
+  "recommendation": {
+   "action": "BUY_NOW",
+   "product": "Kirkland Signature Performance+ V3.0, 2 dozen (24 balls)",
+   "retailer": "Costco warehouse",
+   "current_price": 29.99,
+   "usual_low": 29.99,
+   "usual_high": 39.99,
+   "strike_price": 34.99,
+   "pack_size": 24,
+   "strike_unit_price": 1.46,
+   "wait_for": "",
+   "why": "About $29.99 in the warehouse, under its $34.99 buy-under, and the best urethane value per ball."
+  },
+  "normalization": {
+   "unit": "Price per ball",
+   "unit_short": "ball",
+   "unit_rationale": "Price per ball is the countable label unit. Losses decide real cost for most players, so cost per round is roughly (balls lost + wear) × price per ball. A player losing 2 balls per round spends about 2 ball-prices per round regardless of durability.",
+   "quality_adjustment": "Effective cost = price per ball ÷ (performance index × usable-life factor). Performance index (1.0 = Pro V1-level): tour urethane 0.95–1.0; Kirkland Performance+ about 0.85–0.9 for a mid-speed player and about 0.75 for a +4 player; value urethane such as Vice Pro about 0.9; ionomer soft balls about 0.6–0.7 for approach and short-game shots, close to 1.0 for a beginner who doesn't use spin. Usable-life factor: 1.0 new, 0.85–0.9 mint/5A used, 0.7 B or \"A\" grade used. These scores are judgment, not measured values; use them to rank balls.",
+   "formula": "effective cost = price per ball ÷ (performance index × usable-life factor)",
+   "bands": [
+    {
+     "label": "Budget ionomer",
+     "low": 1.2,
+     "high": 2.1,
+     "verdict": "Fine if you don't attack pins. Watch for hard feel and no greenside control."
+    },
+    {
+     "label": "Mainstream soft ionomer",
+     "low": 2.1,
+     "high": 2.5,
+     "verdict": "Marginally better quality control and brand for the money. Velocity is a trap."
+    },
+    {
+     "label": "Value urethane",
+     "low": 1.25,
+     "high": 3.33,
+     "verdict": "Best value segment. Kirkland is cheapest; Maxfli Tour and Vice Pro suit players who want more spin."
+    },
+    {
+     "label": "Tour urethane",
+     "low": 4.1,
+     "high": 4.83,
+     "verdict": "Buys consistency and short-game spin. Best on promo or used."
+    },
+    {
+     "label": "Used premium",
+     "low": 2,
+     "high": 3.3,
+     "verdict": "Cheapest way to play a Pro V1. Check the grade and model year."
+    }
+   ],
+   "size_economics": "Kirkland is sold as 2 dozen: about $1.25 per ball in the warehouse, or $1.67 shipped. Vice Pro drops from $39.99 per dozen at one dozen to $37.99 at 3 dozen and $34.99 at 6 dozen. Amazon Basics Core Soft is $14.49 per dozen or $24 for 24."
+  },
+  "diminishing_returns": {
+   "knee_unit_price": 1.25,
+   "knee_example": "Kirkland Signature Performance+ at about $1.25 per ball ($15 per dozen) in a Costco warehouse, a real urethane ball.",
+   "below_knee": "You give up urethane greenside spin and wet-condition consistency. An ionomer ball like Amazon Basics Core Soft ($14.49 per dozen) is fine if you don't attack pins.",
+   "above_knee": "Maxfli Tour and Vice Pro, at about $3.00–$3.33 per ball, add real greenside spin. Pro V1 at about $4.83 adds more consistent manufacturing, for about $1.80 more per ball than Vice Pro bought in bulk. For fast single-digit players (driver above ~110 mph) the sweet spot moves to about $3–$4.80.",
+   "curve": [
+    {
+     "unit_price": 1,
+     "quality": 35,
+     "label": null
+    },
+    {
+     "unit_price": 1.21,
+     "quality": 55,
+     "label": null
+    },
+    {
+     "unit_price": 1.25,
+     "quality": 80,
+     "label": "Sweet spot: Kirkland Performance+"
+    },
+    {
+     "unit_price": 2,
+     "quality": 84,
+     "label": null
+    },
+    {
+     "unit_price": 2.5,
+     "quality": 87,
+     "label": null
+    },
+    {
+     "unit_price": 3,
+     "quality": 90,
+     "label": "Vice Pro"
+    },
+    {
+     "unit_price": 3.75,
+     "quality": 94,
+     "label": null
+    },
+    {
+     "unit_price": 4.83,
+     "quality": 97,
+     "label": "Pro V1"
+    }
+   ]
+  },
+  "awards": {
+   "best_overall": {
+    "product": "Titleist Pro V1, 1 dozen",
+    "why": "The reference tour ball: consistent manufacturing and strong spin everywhere. $53 with the $5-off offer until Jan 2."
+   },
+   "best_value": {
+    "product": "Kirkland Signature Performance+ V3.0, 2 dozen (24 balls)",
+    "why": "Real urethane at about $1.25 per ball in the warehouse. Weak spin around the greens, so short-game players may want more."
+   },
+   "best_budget": {
+    "product": "Amazon Basics Core Soft, 1 dozen",
+    "why": "2-piece ionomer at $14.49 per dozen (about $1.21 per ball) with reasonable lab performance for a soft ionomer."
+   },
+   "best_premium": {
+    "product": "",
+    "why": ""
+   },
+   "best_for_beginners": {
+    "product": "Amazon Basics Core Soft, 1 dozen",
+    "why": "Cheapest entry at $14.49 per dozen; upgrade to Kirkland once you hit greens consistently."
+   },
+   "longest_lasting": {
+    "product": "",
+    "why": ""
+   },
+   "avoid": {
+    "product": "Titleist Velocity",
+    "why": "About $29.99 for a 2-piece ionomer that spun the least around the greens of 48 balls in MyGolfSpy's 2026 test."
+   }
+  },
+  "spec_criteria": [
+   {
+    "spec": "Cover material (urethane vs surlyn/ionomer)",
+    "weight": 30,
+    "what_good_looks_like": "Urethane if you attack pins and want greenside spin; ionomer if you want cheaper, more durable and don't use spin",
+    "how_to_check": "Stated on the box and product page",
+    "why_it_matters": "Predicts greenside spin more than anything else"
+   },
+   {
+    "spec": "Robot-test spin and launch data",
+    "weight": 25,
+    "what_good_looks_like": "Independent robot-test data at your swing speed (MyGolfSpy, Today's Golfer)",
+    "how_to_check": "Read independent robot tests",
+    "why_it_matters": "The only data worth trusting, and it is independent"
+   },
+   {
+    "spec": "Compression and swing-speed match",
+    "weight": 15,
+    "what_good_looks_like": "Firm tour balls only if your driver speed is above about 95 mph",
+    "how_to_check": "Compression is often not published; treat \"soft\" or \"low compression\" labels as unreliable and rely on test data",
+    "why_it_matters": "Firm tour balls under about 95 mph give up distance and feel"
+   },
+   {
+    "spec": "USGA/R&A conforming listing",
+    "weight": 15,
+    "what_good_looks_like": "Model appears on the USGA conforming list",
+    "how_to_check": "Check the USGA conforming list",
+    "why_it_matters": "The only check on legality; without it the ball is illegal in competition"
+   },
+   {
+    "spec": "Layers",
+    "weight": 10,
+    "what_good_looks_like": "Three or more layers indicates a urethane tour ball",
+    "how_to_check": "Printed on the box",
+    "why_it_matters": "More layers do not mean better; four or five layers buy only a slightly better driver/iron spin split for fast swingers"
+   },
+   {
+    "spec": "Consistent manufacturing",
+    "weight": 5,
+    "what_good_looks_like": "Centered cores and uniform balls from a named maker",
+    "how_to_check": "Buy by model name from a named seller; consistency is best at Pro V1 level",
+    "why_it_matters": "Off-center cores make cheap balls feel random on putts"
+   }
+  ],
+  "marketing_noise": [
+   {
+    "claim": "\"Tour-level\" or \"tour-inspired\"",
+    "reality": "Does not predict quality"
+   },
+   {
+    "claim": "\"Distance\"",
+    "reality": "A feel claim, not a performance measure"
+   },
+   {
+    "claim": "\"AAAAA\" grade",
+    "reality": "Not standardised across sellers"
+   },
+   {
+    "claim": "\"Refinished\"",
+    "reality": "Means repainted from previously played balls"
+   },
+   {
+    "claim": "Dimple counts",
+    "reality": "Do not compare across brands"
+   },
+   {
+    "claim": "\"Soft\" or \"low compression\"",
+    "reality": "Compression is often not published, so these labels are unreliable"
+   },
+   {
+    "claim": "More layers means a better ball",
+    "reality": "More layers do not mean better"
+   },
+   {
+    "claim": "Fitted or stage models (Pro V1 vs V1x, Tour B X vs XS)",
+    "reality": "The money buys a better launch and spin match, not raw quality"
+   },
+   {
+    "claim": "Alignment and personalisation features",
+    "reality": "Cosmetic"
+   }
+  ],
+  "value_traps": [
+   {
+    "trap": "Titleist Velocity at $29.99",
+    "why_it_looks_good": "Trusted brand at a modest price",
+    "why_it_isnt": "It costs twice Amazon Basics ($14.49) and spun the least around the greens of 48 balls in MyGolfSpy's 2026 test",
+    "instead": "Amazon Basics Core Soft or Supersoft/Tour Soft on sale"
+   },
+   {
+    "trap": "Premium balls when you lose 3+ per round",
+    "why_it_looks_good": "Tour-level performance",
+    "why_it_isnt": "A $4.83 ball lost often costs more per round than anything else",
+    "instead": "Kirkland or a used ball"
+   },
+   {
+    "trap": "Off-brand \"AAAAA\" lake balls",
+    "why_it_looks_good": "Cheap premium-sounding grade",
+    "why_it_isnt": "The grade is not standardised and model mixes vary",
+    "instead": "Buy by model name from a named reseller"
+   },
+   {
+    "trap": "Prior-generation or \"refinished\" Pro V1 on Amazon",
+    "why_it_looks_good": "Pro V1 name at a discount",
+    "why_it_isnt": "Listing says \"refinished and repainted from previously played balls\" and can sit near the price of new when discounted",
+    "instead": "Check the price against a new dozen first, or buy a graded used Pro V1/V1x"
+   },
+   {
+    "trap": "Vice Pro Soft at $38.97 (Walmart)",
+    "why_it_looks_good": "Value urethane from a known direct brand",
+    "why_it_isnt": "Not a compelling gain over Kirkland unless you want a softer feel",
+    "instead": "Buy on vicegolf.com at $34.99 or less at 6 dozen, or choose Kirkland"
+   }
+  ],
+  "tiers": [
+   {
+    "tier": "Budget ionomer",
+    "price_range": "$14–$25 per dozen",
+    "unit_price_range": "~$1.20–$2.10 / ball",
+    "who_its_for": "Beginners and players who don't attack pins",
+    "representative_brands": [
+     "Amazon Basics",
+     "TaylorMade Distance+",
+     "Walmart Top Flite"
+    ],
+    "verdict": "Amazon Basics Core Soft is the best value; avoid balls that feel hard and give no greenside control."
+   },
+   {
+    "tier": "Mainstream soft ionomer",
+    "price_range": "$25–$30 per dozen",
+    "unit_price_range": "$2.10–$2.50 / ball",
+    "who_its_for": "Players wanting brand and slightly better quality control without urethane",
+    "representative_brands": [
+     "Callaway Supersoft",
+     "Titleist Tour Soft",
+     "Bridgestone e6",
+     "Titleist Velocity"
+    ],
+    "verdict": "Supersoft or Tour Soft on sale; Velocity is a trap."
+   },
+   {
+    "tier": "Value urethane",
+    "price_range": "~$15 per dozen (Kirkland, in the warehouse) up to ~$40 (Vice, Maxfli, Snell, Wilson, Mizuno)",
+    "unit_price_range": "$1.25–$3.33 / ball",
+    "who_its_for": "Serious hobbyists wanting urethane spin; pick by swing speed",
+    "representative_brands": [
+     "Kirkland Signature",
+     "Vice",
+     "Maxfli",
+     "Snell",
+     "Wilson",
+     "Mizuno"
+    ],
+    "verdict": "Kirkland is the cheapest; pay up for Maxfli Tour or Vice Pro if you want spin around the greens."
+   },
+   {
+    "tier": "Tour urethane",
+    "price_range": "$50–$58 per dozen",
+    "unit_price_range": "$4.15–$4.85 / ball",
+    "who_its_for": "Fast, skilled swingers who lose few balls",
+    "representative_brands": [
+     "Titleist Pro V1",
+     "TaylorMade TP5",
+     "Callaway Chrome Soft",
+     "Srixon Z-Star",
+     "Bridgestone Tour B"
+    ],
+    "verdict": "Buys consistency and short-game spin; best value is a Pro V1 on the $5-off offer, or used."
+   },
+   {
+    "tier": "Used premium",
+    "price_range": "$25–$40 per dozen",
+    "unit_price_range": "~$2–$3.30 / ball",
+    "who_its_for": "Players who want a Pro V1 for less",
+    "representative_brands": [
+     "Reload (Pro V1x)",
+     "Lost Golf Balls",
+     "Phoenix",
+     "Golf Ball Direct"
+    ],
+    "verdict": "The cheapest way to play a Pro V1; check the grade and model year."
+   }
+  ],
+  "consensus": {
+   "expert_view": "MyGolfSpy named Kirkland its best value ball of 2025. Its 2026 robot test of 48 balls was cooler: Kirkland's spin on a 35-yard pitch was close to the best cheap ionomer ball, while the $39.99 Maxfli Tour matched the top premium balls. Paying more bought distance only at a 115 mph swing.",
+   "community_view": "Mid-speed players agree it is excellent value: an 85–90 mph swinger saw no appreciable difference from Maxfli Tour X, and a 100–110 mph friend gained 10 yards over Vice Pro Plus.",
+   "where_they_disagree": "Fast, skilled players (+3 and +4.7 handicaps, ~113–120 mph) found a noticeable downgrade on a GC Quad: driver spin ~2950 rpm vs ~2400 for Tour B X, and much lower wedge spin. Kirkland is too spinny and weak around the greens for them."
+  },
+  "price_segments": {
+   "dimension": "Quality tier",
+   "why": "Cover type (urethane vs ionomer) sets the price, and you choose it before the brand.",
+   "segments": [
+    {
+     "label": "Budget ionomer",
+     "price_low": 14,
+     "price_high": 25,
+     "typical_price": null,
+     "unit_price_range": "$1.20–$2.10 / ball",
+     "what_you_get": "A basic 2-piece ionomer ball; typical price $14.49–$24.99 per dozen",
+     "best_pick": "Amazon Basics Core Soft",
+     "watch_out": "Balls that feel hard and give no greenside control"
+    },
+    {
+     "label": "Mainstream soft ionomer",
+     "price_low": 25,
+     "price_high": 30,
+     "typical_price": 26.99,
+     "unit_price_range": "$2.10–$2.50 / ball",
+     "what_you_get": "Marginally better quality control and brand",
+     "best_pick": "Callaway Supersoft",
+     "watch_out": "Velocity is a trap"
+    },
+    {
+     "label": "Value urethane",
+     "price_low": 15,
+     "price_high": 40,
+     "typical_price": null,
+     "unit_price_range": "$1.25–$3.33 / ball",
+     "what_you_get": "A real urethane cover at well below tour prices; best pick depends on swing speed",
+     "best_pick": "Kirkland Signature Performance+ V3.0",
+     "watch_out": "Kirkland's weak greenside spin, and high driver spin if you swing fast"
+    },
+    {
+     "label": "Tour urethane",
+     "price_low": 50,
+     "price_high": 58,
+     "typical_price": null,
+     "unit_price_range": "$4.15–$4.85 / ball",
+     "what_you_get": "Consistency and short-game spin; typical price $54.99–$57.99",
+     "best_pick": "Bridgestone Tour B X / XS",
+     "watch_out": "Cost per round climbs fast if you lose balls"
+    },
+    {
+     "label": "Used premium",
+     "price_low": 25,
+     "price_high": 40,
+     "typical_price": null,
+     "unit_price_range": "~$2–$3.30 / ball",
+     "what_you_get": "The cheapest way to play a Pro V1; example Reload Pro V1x at $39.49",
+     "best_pick": "Titleist Pro V1 / Pro V1x",
+     "watch_out": "Check the grade and the model year"
+    }
+   ]
+  },
+  "brands": [
+   {
+    "brand": "Titleist",
+    "positioning": "Premium",
+    "summary": "The reference ball maker, with the most consistent quality, largest market share, and a deep resale and used market.",
+    "pros": [
+     "Consistency",
+     "Availability",
+     "Strong used market"
+    ],
+    "cons": [
+     "Price",
+     "Rare discounts",
+     "Mediocre mid-tier (Velocity)"
+    ],
+    "price_range": "~$25–$58",
+    "best_for": "Golfers who play often and want the reference ball",
+    "verdict": "Buy Pro V1 only on the $5-off offer or used."
+   },
+   {
+    "brand": "Callaway",
+    "positioning": "Premium to mainstream",
+    "summary": "Chrome Soft is a soft-feel tour ball and Supersoft is the mainstream soft ionomer leader.",
+    "pros": [
+     "Feel",
+     "Broad line"
+    ],
+    "cons": [
+     "Inconsistent pricing",
+     "Rebadged mid-tier models"
+    ],
+    "price_range": "~$25–$58",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "TaylorMade",
+    "positioning": "Premium",
+    "summary": "TP5 is a tour ball; the budget line is weak.",
+    "pros": [
+     "Tour-level TP5"
+    ],
+    "cons": [
+     "Heavy premium price",
+     "Weak budget line"
+    ],
+    "price_range": "~$23–$58",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Bridgestone",
+    "positioning": "Premium to mainstream",
+    "summary": "A fitting-led brand with Tour B models tuned for swing speed, often a bit cheaper than Pro V1.",
+    "pros": [
+     "Fitting-led models",
+     "Often cheaper than Pro V1"
+    ],
+    "cons": [],
+    "price_range": "~$24–$55",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Srixon",
+    "positioning": "Premium to mainstream",
+    "summary": "Z-Star is a tour ball at a lower price than Pro V1.",
+    "pros": [
+     "Tour ball below Pro V1 price"
+    ],
+    "cons": [],
+    "price_range": "~$25–$55",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Costco Kirkland Signature",
+    "positioning": "Store brand",
+    "summary": "Costco's urethane ball has been made by a name manufacturer in the past; the current maker is unconfirmed.",
+    "pros": [
+     "Price",
+     "Urethane cover"
+    ],
+    "cons": [
+     "Membership needed",
+     "Weak spin around the greens",
+     "Costs $10 more shipped"
+    ],
+    "price_range": "~$30 per 2 dozen in the warehouse",
+    "best_for": "Most serious hobbyists, especially mid-speed swingers",
+    "verdict": "Best value for most buyers; fast, skilled swingers should look elsewhere."
+   },
+   {
+    "brand": "Vice",
+    "positioning": "Direct-to-consumer",
+    "summary": "Sells urethane balls direct at lower prices than the majors, with volume discounts.",
+    "pros": [
+     "Urethane at a lower price",
+     "Volume discounts"
+    ],
+    "cons": [
+     "Price creeps to $40 per dozen at one dozen"
+    ],
+    "price_range": "~$35–$40 for Pro",
+    "best_for": "",
+    "verdict": "Buy at the 6-dozen price of $34.99 per dozen; don't pay $39.99 for one dozen."
+   },
+   {
+    "brand": "Snell",
+    "positioning": "Direct-to-consumer challenger",
+    "summary": "Founded by a former Titleist ball-development engineer; known for tour-level urethane at a lower price and strong enthusiast and independent-tester reviews.",
+    "pros": [
+     "Premium-style construction at a mid price",
+     "Fitting-style model choice",
+     "Frequent multi-dozen discounts",
+     "Good online reputation"
+    ],
+    "cons": [
+     "Limited retail presence and availability",
+     "Fewer lines, no budget ionomer",
+     "Less independent test data than the majors"
+    ],
+    "price_range": "~$30–$40",
+    "best_for": "5–12 handicap player who wants urethane spin and feel and finds Kirkland too spinny",
+    "verdict": "A good step up from Kirkland for softer urethane feel if you buy multi-dozen lots; Kirkland still wins on price per ball."
+   },
+   {
+    "brand": "Maxfli",
+    "positioning": "Enthusiast and value urethane",
+    "summary": "The $39.99 Maxfli Tour matched the top premium balls for greenside spin in MyGolfSpy's 2026 robot test.",
+    "pros": [
+     "Tour-level greenside spin",
+     "About $18 a dozen less than a Pro V1"
+    ],
+    "cons": [],
+    "price_range": "~$30–$40",
+    "best_for": "Players who want spin without paying for a Pro V1",
+    "verdict": "The step up from Kirkland if your short game needs spin."
+   },
+   {
+    "brand": "Wilson",
+    "positioning": "Enthusiast and value urethane",
+    "summary": "Staff Model is a tour ball at an enthusiast price.",
+    "pros": [
+     "Tour ball at an enthusiast price"
+    ],
+    "cons": [],
+    "price_range": "~$30–$40",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Mizuno",
+    "positioning": "Enthusiast and value urethane",
+    "summary": "RB Tour and RB Tour X sit at the upper end of value urethane.",
+    "pros": [],
+    "cons": [],
+    "price_range": "~$30–$40",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Amazon Basics",
+    "positioning": "Store brand",
+    "summary": "A new 2-piece ionomer ball at $14.49 per dozen with reasonable lab performance for a soft ionomer.",
+    "pros": [
+     "Price",
+     "Reasonable lab performance for a soft ionomer"
+    ],
+    "cons": [
+     "Limited track record",
+     "No urethane"
+    ],
+    "price_range": "~$14.49 per dozen",
+    "best_for": "Beginners",
+    "verdict": "Best budget pick; upgrade to Kirkland urethane when you start hitting greens consistently."
+   },
+   {
+    "brand": "Walmart Top Flite / Precept",
+    "positioning": "Budget",
+    "summary": "Budget balls at about $14.99.",
+    "pros": [],
+    "cons": [],
+    "price_range": "~$14.99",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Seed Golf",
+    "positioning": "Niche eco brand",
+    "summary": "A niche eco brand at about $39.99.",
+    "pros": [],
+    "cons": [],
+    "price_range": "~$39.99",
+    "best_for": "",
+    "verdict": "Not recommended as a value play."
+   }
+  ],
+  "products": [
+   {
+    "name": "Kirkland Signature Performance+ V3.0 (2 dozen)",
+    "brand": "Costco Kirkland Signature",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "seen",
+    "street_price": 29.99,
+    "pack_size": 24,
+    "unit_price": 1.25,
+    "quality_score": 78,
+    "value_score": 96,
+    "historical_low": 29.99,
+    "usual_low": 29.99,
+    "usual_high": 39.99,
+    "typical_sale": "Rarely discounts; buy whenever needed",
+    "buy_under": 34.99,
+    "where_to_buy": [
+     "Costco warehouse (membership)",
+     "Costco.com (~$39.99 shipped)"
+    ],
+    "pros": [
+     "Urethane cover",
+     "Drives close to a Pro V1 in robot testing",
+     "Holds spin when wet",
+     "~$1.25 per ball in the warehouse"
+    ],
+    "cons": [
+     "Greenside spin close to cheaper ionomer balls (MyGolfSpy 2026)",
+     "Too spinny off the driver for fast, skilled swingers",
+     "Membership needed",
+     "Reformulated between versions"
+    ],
+    "best_for": "Mid-speed hobbyists (about 85–105 mph) wanting urethane at the lowest price"
+   },
+   {
+    "name": "Titleist Pro V1 (1 dozen)",
+    "brand": "Titleist",
+    "tier": "Tour urethane",
+    "segment": "Tour urethane",
+    "price_basis": "seen",
+    "street_price": 53,
+    "pack_size": 12,
+    "unit_price": 4.42,
+    "quality_score": 98,
+    "value_score": 38,
+    "historical_low": null,
+    "usual_low": 53,
+    "usual_high": 58,
+    "typical_sale": "$5 off a dozen, Nov 20 to Jan 2",
+    "buy_under": 53,
+    "where_to_buy": [
+     "Titleist.com",
+     "Retailers",
+     "Amazon (prior-gen and refinished listings)"
+    ],
+    "pros": [
+     "Reference ball",
+     "Consistent manufacturing",
+     "Strong spin on every shot"
+    ],
+    "cons": [
+     "$58 per dozen when it isn't on offer",
+     "Rarely discounted",
+     "Costly if you lose 3+ balls per round"
+    ],
+    "best_for": "Low-handicap players who lose 0–1 ball per round"
+   },
+   {
+    "name": "Titleist Pro V1x pre-owned (Reload, 12 count)",
+    "brand": "Titleist",
+    "tier": "Used premium",
+    "segment": "Used premium",
+    "price_basis": "seen",
+    "street_price": 39.49,
+    "pack_size": 12,
+    "unit_price": 3.29,
+    "quality_score": 90,
+    "value_score": 60,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Seen down from $49.99",
+    "buy_under": 35,
+    "where_to_buy": [
+     "Walmart (Reload listing)"
+    ],
+    "pros": [
+     "Cheapest way to play a Pro V1-level ball",
+     "Named model"
+    ],
+    "cons": [
+     "Grade and model year must be checked",
+     "Seen price is above the $35 target"
+    ],
+    "best_for": "Competition rounds on a budget"
+   },
+   {
+    "name": "Vice Pro (1 dozen)",
+    "brand": "Vice",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "seen",
+    "street_price": 39.99,
+    "pack_size": 12,
+    "unit_price": 3.33,
+    "quality_score": 88,
+    "value_score": 62,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "$37.99 per dozen at 3 dozen; $34.99 per dozen at 6 dozen ($209.94, down from $239.94)",
+    "buy_under": 34.99,
+    "where_to_buy": [
+     "vicegolf.com (free shipping)"
+    ],
+    "pros": [
+     "3-layer cast urethane",
+     "Firmer, more consistent tour-style ball",
+     "Volume discounts"
+    ],
+    "cons": [
+     "$39.99 for a single dozen",
+     "Costs about twice Kirkland per ball"
+    ],
+    "best_for": "Fast, skilled swingers who find Kirkland too spinny"
+   },
+   {
+    "name": "Vice Pro Soft (1 dozen)",
+    "brand": "Vice",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "seen",
+    "street_price": 38.97,
+    "pack_size": 12,
+    "unit_price": 3.25,
+    "quality_score": 82,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Marketplace offer from $34.99; likely $34.99–$39.99 on vicegolf.com (est.)",
+    "buy_under": 34.99,
+    "where_to_buy": [
+     "Walmart.com (sold and shipped by Walmart, free 90-day returns)",
+     "vicegolf.com"
+    ],
+    "pros": [
+     "Softer feel",
+     "Free 90-day returns at Walmart"
+    ],
+    "cons": [
+     "Not a compelling gain over Kirkland unless you want softer feel",
+     "Cheaper at 6 dozen on vicegolf.com"
+    ],
+    "best_for": "Players wanting a softer urethane feel"
+   },
+   {
+    "name": "Amazon Basics Core Soft (1 dozen)",
+    "brand": "Amazon Basics",
+    "tier": "Budget ionomer",
+    "segment": "Budget ionomer",
+    "price_basis": "seen",
+    "street_price": 14.49,
+    "pack_size": 12,
+    "unit_price": 1.21,
+    "quality_score": 55,
+    "value_score": 90,
+    "historical_low": 14.4,
+    "usual_low": 14.4,
+    "usual_high": 14.49,
+    "typical_sale": "$24 for 24 balls",
+    "buy_under": 14.49,
+    "where_to_buy": [
+     "Amazon"
+    ],
+    "pros": [
+     "Lowest price benchmark",
+     "2-piece ionomer, low compression",
+     "Reasonable lab performance for a soft ionomer"
+    ],
+    "cons": [
+     "No urethane, limited greenside control",
+     "Limited track record"
+    ],
+    "best_for": "Beginners and anyone who doesn't attack pins"
+   },
+   {
+    "name": "Callaway Supersoft",
+    "brand": "Callaway",
+    "tier": "Mainstream soft ionomer",
+    "segment": "Mainstream soft ionomer",
+    "price_basis": "seen",
+    "street_price": 26.99,
+    "pack_size": 12,
+    "unit_price": 2.25,
+    "quality_score": 60,
+    "value_score": 58,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Goes on sale often",
+    "buy_under": 24.99,
+    "where_to_buy": [],
+    "pros": [
+     "Category leader for soft ionomer balls"
+    ],
+    "cons": [
+     "Costs about twice Amazon Basics"
+    ],
+    "best_for": "Buyers who want a soft ionomer on sale"
+   },
+   {
+    "name": "Callaway Chrome Soft",
+    "brand": "Callaway",
+    "tier": "Tour urethane",
+    "segment": "Tour urethane",
+    "price_basis": "seen",
+    "street_price": 54.99,
+    "pack_size": 12,
+    "unit_price": 4.58,
+    "quality_score": 95,
+    "value_score": 35,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Soft-feel tour ball",
+     "Predictable"
+    ],
+    "cons": [
+     "~$55 per dozen"
+    ],
+    "best_for": "Players wanting a soft-feel tour ball"
+   },
+   {
+    "name": "Callaway ERC Soft",
+    "brand": "Callaway",
+    "tier": "Tour urethane",
+    "segment": "Tour urethane",
+    "price_basis": "estimate",
+    "street_price": 44.99,
+    "pack_size": 12,
+    "unit_price": 3.75,
+    "quality_score": 85,
+    "value_score": 45,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [
+     "Priced well above Kirkland"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Callaway Warbird (15 balls)",
+    "brand": "Callaway",
+    "tier": "Budget ionomer",
+    "segment": "Budget ionomer",
+    "price_basis": "estimate",
+    "street_price": 24.99,
+    "pack_size": 15,
+    "unit_price": 1.67,
+    "quality_score": 45,
+    "value_score": 65,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "15-ball pack"
+    ],
+    "cons": [],
+    "best_for": "Budget play"
+   },
+   {
+    "name": "TaylorMade TP5 / TP5x",
+    "brand": "TaylorMade",
+    "tier": "Tour urethane",
+    "segment": "Tour urethane",
+    "price_basis": "seen",
+    "street_price": 57.99,
+    "pack_size": 12,
+    "unit_price": 4.83,
+    "quality_score": 96,
+    "value_score": 35,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Tour ball",
+     "5-layer construction (TP5x)"
+    ],
+    "cons": [
+     "Heavy premium price"
+    ],
+    "best_for": "Fast swingers wanting a tour ball"
+   },
+   {
+    "name": "TaylorMade Soft Response",
+    "brand": "TaylorMade",
+    "tier": "Budget ionomer",
+    "segment": "Budget ionomer",
+    "price_basis": "estimate",
+    "street_price": 24.99,
+    "pack_size": 12,
+    "unit_price": 2.08,
+    "quality_score": 50,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [
+     "Costs more than Amazon Basics"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "TaylorMade Distance+",
+    "brand": "TaylorMade",
+    "tier": "Budget ionomer",
+    "segment": "Budget ionomer",
+    "price_basis": "estimate",
+    "street_price": 22.99,
+    "pack_size": 12,
+    "unit_price": 1.92,
+    "quality_score": 42,
+    "value_score": 52,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [
+     "Feels hard, little greenside control"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Titleist Tour Soft",
+    "brand": "Titleist",
+    "tier": "Mainstream soft ionomer",
+    "segment": "Mainstream soft ionomer",
+    "price_basis": "estimate",
+    "street_price": 29.99,
+    "pack_size": 12,
+    "unit_price": 2.5,
+    "quality_score": 62,
+    "value_score": 58,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Goes on sale often",
+    "buy_under": 24.99,
+    "where_to_buy": [],
+    "pros": [
+     "Titleist page calls it a hidden gem"
+    ],
+    "cons": [],
+    "best_for": "Buyers who want a soft ionomer on sale"
+   },
+   {
+    "name": "Titleist Velocity",
+    "brand": "Titleist",
+    "tier": "Mainstream soft ionomer",
+    "segment": "Mainstream soft ionomer",
+    "price_basis": "seen",
+    "street_price": 29.99,
+    "pack_size": 12,
+    "unit_price": 2.5,
+    "quality_score": 52,
+    "value_score": 15,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Trusted brand"
+    ],
+    "cons": [
+     "Lowest greenside spin of 48 balls in MyGolfSpy's 2026 test",
+     "Costs twice Amazon Basics"
+    ],
+    "best_for": "Nobody; skip it"
+   },
+   {
+    "name": "Titleist AVX",
+    "brand": "Titleist",
+    "tier": "Tour urethane",
+    "segment": "Tour urethane",
+    "price_basis": "seen",
+    "street_price": 50,
+    "pack_size": 12,
+    "unit_price": 4.17,
+    "quality_score": 94,
+    "value_score": 33,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [
+     "$50 per dozen"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Titleist TruFeel (2026)",
+    "brand": "Titleist",
+    "tier": "Budget ionomer",
+    "segment": "Budget ionomer",
+    "price_basis": "seen",
+    "street_price": 24.99,
+    "pack_size": 12,
+    "unit_price": 2.08,
+    "quality_score": 50,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [
+     "Low greenside spin"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Bridgestone Tour B X / XS",
+    "brand": "Bridgestone",
+    "tier": "Tour urethane",
+    "segment": "Tour urethane",
+    "price_basis": "seen",
+    "street_price": 54.99,
+    "pack_size": 12,
+    "unit_price": 4.58,
+    "quality_score": 95,
+    "value_score": 48,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Fitting-led models by swing speed",
+     "Cheaper than Pro V1",
+     "Low driver spin (~2400 rpm for Tour B X)"
+    ],
+    "cons": [],
+    "best_for": "Fast swingers wanting a Pro V1 alternative"
+   },
+   {
+    "name": "Bridgestone e12 Soft / e6",
+    "brand": "Bridgestone",
+    "tier": "Mainstream soft ionomer",
+    "segment": "Mainstream soft ionomer",
+    "price_basis": "estimate",
+    "street_price": 29.99,
+    "pack_size": 12,
+    "unit_price": 2.5,
+    "quality_score": 58,
+    "value_score": 52,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [],
+    "best_for": ""
+   },
+   {
+    "name": "Srixon Z-Star / Z-Star XV",
+    "brand": "Srixon",
+    "tier": "Tour urethane",
+    "segment": "Tour urethane",
+    "price_basis": "seen",
+    "street_price": 54.99,
+    "pack_size": 12,
+    "unit_price": 4.58,
+    "quality_score": 95,
+    "value_score": 48,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Tour ball at lower price than Pro V1"
+    ],
+    "cons": [],
+    "best_for": "Players wanting a tour ball for less than Pro V1"
+   },
+   {
+    "name": "Srixon Soft Feel",
+    "brand": "Srixon",
+    "tier": "Budget ionomer",
+    "segment": "Budget ionomer",
+    "price_basis": "estimate",
+    "street_price": 24.99,
+    "pack_size": 12,
+    "unit_price": 2.08,
+    "quality_score": 50,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [],
+    "best_for": ""
+   },
+   {
+    "name": "Snell MTB Black / MTB-X",
+    "brand": "Snell Golf",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "estimate",
+    "street_price": 32.99,
+    "pack_size": 12,
+    "unit_price": 2.75,
+    "quality_score": 86,
+    "value_score": 60,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "Cuts price on multi-dozen or sale bundles",
+    "buy_under": 32.99,
+    "where_to_buy": [
+     "snellgolf.com",
+     "Some Amazon listings"
+    ],
+    "pros": [
+     "Real urethane tour ball about 40% below Pro V1",
+     "Two models by swing speed",
+     "Good greenside spin and soft feel (MTB Black)"
+    ],
+    "cons": [
+     "Direct-to-consumer, shipping and returns less convenient",
+     "About twice Kirkland per ball",
+     "Little used market, fewer independent tests"
+    ],
+    "best_for": "5–12 handicappers who find Kirkland too spinny"
+   },
+   {
+    "name": "Wilson Staff Model / Triad / Duo Soft",
+    "brand": "Wilson",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "estimate",
+    "street_price": 29.99,
+    "pack_size": 12,
+    "unit_price": 2.5,
+    "quality_score": 78,
+    "value_score": 62,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Staff Model is a tour ball at an enthusiast price"
+    ],
+    "cons": [],
+    "best_for": ""
+   },
+   {
+    "name": "Mizuno RB Tour / RB Tour X",
+    "brand": "Mizuno",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "estimate",
+    "street_price": 39.99,
+    "pack_size": 12,
+    "unit_price": 3.33,
+    "quality_score": 82,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [],
+    "best_for": ""
+   },
+   {
+    "name": "Maxfli Tour",
+    "brand": "Maxfli",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "seen",
+    "street_price": 39.99,
+    "pack_size": 12,
+    "unit_price": 3.33,
+    "quality_score": 86,
+    "value_score": 66,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Matched the top premium balls for greenside spin (MyGolfSpy 2026)"
+    ],
+    "cons": [
+     "Costs more than twice Kirkland per ball"
+    ],
+    "best_for": "Players who want tour-ball spin for less"
+   },
+   {
+    "name": "Walmart Top Flite / Precept",
+    "brand": "Walmart",
+    "tier": "Budget ionomer",
+    "segment": "Budget ionomer",
+    "price_basis": "estimate",
+    "street_price": 14.99,
+    "pack_size": 12,
+    "unit_price": 1.25,
+    "quality_score": 35,
+    "value_score": 55,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Walmart"
+    ],
+    "pros": [],
+    "cons": [
+     "Not checked"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Kirkland Signature 3-piece (older V3) vs Performance+ (4-piece)",
+    "brand": "Costco Kirkland Signature",
+    "tier": "Value urethane",
+    "segment": "Value urethane",
+    "price_basis": "unknown",
+    "street_price": null,
+    "pack_size": null,
+    "unit_price": null,
+    "quality_score": 70,
+    "value_score": 70,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Costco"
+    ],
+    "pros": [],
+    "cons": [
+     "Construction unverified; the 4-piece line is probably stale"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Used/recycled balls (Lost Golf Balls, Phoenix, Golf Ball Direct)",
+    "brand": "Various resellers",
+    "tier": "Used premium",
+    "segment": "Used premium",
+    "price_basis": "estimate",
+    "street_price": 24.99,
+    "pack_size": 12,
+    "unit_price": 2.08,
+    "quality_score": 60,
+    "value_score": 65,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Lost Golf Balls",
+     "Phoenix",
+     "Golf Ball Direct"
+    ],
+    "pros": [
+     "Cheap way into premium models"
+    ],
+    "cons": [
+     "Grade and model mix vary",
+     "Costco/Amazon recycled not confirmed"
+    ],
+    "best_for": "Buyers who want named models cheaply"
+   },
+   {
+    "name": "Seed Golf SD-01 / SD-02",
+    "brand": "Seed Golf",
+    "tier": "Niche eco",
+    "segment": "",
+    "price_basis": "estimate",
+    "street_price": 39.99,
+    "pack_size": 12,
+    "unit_price": 3.33,
+    "quality_score": 50,
+    "value_score": 20,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [
+     "Not researched",
+     "Not a value play"
+    ],
+    "best_for": ""
+   }
+  ],
+  "deal_intelligence": {
+   "volatility": "Low for the top picks. Kirkland rarely discounts and Pro V1 is rarely below ~$50. Supersoft and Tour Soft go on sale often. Vice price depends on volume.",
+   "sale_cadence": [
+    {
+     "event": "Titleist holiday promo",
+     "timing": "Nov 20 to Jan 2",
+     "typical_depth": "$5 off a dozen Pro V1, Pro V1x, Left Dash or AVX"
+    },
+    {
+     "event": "Spring window",
+     "timing": "March–April (est.)",
+     "typical_depth": "Not stated"
+    },
+    {
+     "event": "Black Friday",
+     "timing": "November (est.)",
+     "typical_depth": "Not stated"
+    },
+    {
+     "event": "Vice volume pricing",
+     "timing": "Always on",
+     "typical_depth": "$39.99 for 1 dozen, $37.99 at 3, $34.99 at 6"
+    },
+    {
+     "event": "Kirkland stock",
+     "timing": "Sells through in late summer; fewer stock-outs in-season",
+     "typical_depth": "Rarely discounted"
+    }
+   ],
+   "best_time_to_buy": "Kirkland: whenever you're in the warehouse, at about $29.99. Pro V1: now, while it's $5 off.",
+   "patience_payoff": "Small. Pro V1's $5-off offer ends Jan 2, and Kirkland rarely discounts, so waiting buys little.",
+   "discount_honesty": "Check 'was' prices: used Pro V1x at $39.49 was marked down from $49.99. Refinished Pro V1 on Amazon can sit near new price. Vice's $34.99 needs 6 dozen. Kirkland costs $10 more shipped than in the warehouse."
+  },
+  "purchase_paths": [
+   {
+    "name": "Cheapest non-mistake",
+    "goal": "Lowest cost for a sensible ball",
+    "total_cost": 29.99,
+    "items": [
+     {
+      "item": "Kirkland Performance+ V3.0, 2 dozen",
+      "price": 29.99,
+      "why": "Urethane at about $1.25 per ball"
+     },
+     {
+      "item": "Alternative: Amazon Basics Core Soft, 2 dozen",
+      "price": 24,
+      "why": "No Costco membership needed"
+     }
+    ],
+    "rationale": "Kirkland is the cheapest urethane ball; Amazon Basics is the fallback without a membership.",
+    "tradeoff": "Gives up greenside spin (Amazon) or fast-swing performance (Kirkland)."
+   },
+   {
+    "name": "Best value build",
+    "goal": "Play ball plus a competition ball",
+    "total_cost": 69.48,
+    "items": [
+     {
+      "item": "Kirkland Performance+ V3.0, 2 dozen",
+      "price": 29.99,
+      "why": "Everyday play ball"
+     },
+     {
+      "item": "Used mint Pro V1/V1x, 1 dozen",
+      "price": 39.49,
+      "why": "Competition ball"
+     }
+    ],
+    "rationale": "Cheap urethane for everyday play and a Pro V1 for events.",
+    "tradeoff": "Gives up a new Pro V1's manufacturing consistency."
+   },
+   {
+    "name": "No-compromise build",
+    "goal": "Best ball regardless of cost",
+    "total_cost": 53,
+    "items": [
+     {
+      "item": "New Pro V1 or V1x, 1 dozen, with the $5-off offer",
+      "price": 53,
+      "why": "Reference tour ball"
+     },
+     {
+      "item": "Alternative: Maxfli Tour, 1 dozen",
+      "price": 39.99,
+      "why": "Matched the top balls for greenside spin in robot testing"
+     }
+    ],
+    "rationale": "Add a fitting if you can.",
+    "tradeoff": "Gives up the saving, about $3 per ball over Kirkland."
+   },
+   {
+    "name": "Entry",
+    "goal": "Beginner ball",
+    "total_cost": 14.49,
+    "items": [
+     {
+      "item": "Amazon Basics Core Soft, 1 dozen",
+      "price": 14.49,
+      "why": "Cheapest sensible ball"
+     }
+    ],
+    "rationale": "Upgrade when you start hitting greens consistently.",
+    "tradeoff": "No urethane greenside spin."
+   },
+   {
+    "name": "First upgrade",
+    "goal": "Move to urethane",
+    "total_cost": 29.99,
+    "items": [
+     {
+      "item": "Kirkland Performance+ V3.0, 2 dozen",
+      "price": 29.99,
+      "why": "Urethane cover at low price"
+     }
+    ],
+    "rationale": "Upgrade further only if swing speed and short game exceed what Kirkland gives (the +3 handicaps' result).",
+    "tradeoff": "Too spinny for very fast swingers."
+   },
+   {
+    "name": "Professional or very fast swinger",
+    "goal": "Tour performance at high swing speed",
+    "total_cost": null,
+    "items": [
+     {
+      "item": "Tour ball (Pro V1x, Tour B X, TP5x) or Vice Pro Plus",
+      "price": null,
+      "why": "Skip Kirkland at this speed"
+     }
+    ],
+    "rationale": "Fast, skilled players found Kirkland too spinny and weak around the greens.",
+    "tradeoff": "Higher cost per ball."
+   }
+  ],
+  "deals_found": [
+   {
+    "product": "Titleist Pro V1 (1 dozen)",
+    "retailer": "Titleist",
+    "price": 53,
+    "pack_size": 12,
+    "url": "https://www.titleist.com/product/pro-v1/005PV1T.html",
+    "note": "$5 off $58, Nov 20 to Jan 2"
+   },
+   {
+    "product": "Vice Pro (6 dozen)",
+    "retailer": "vicegolf.com",
+    "price": 209.94,
+    "pack_size": 72,
+    "url": "https://www.vicegolf.com/golf-balls/vice-golf-pro-white",
+    "note": "Down from $239.94 ($34.99 per dozen); free shipping; $37.99 per dozen at 3 dozen, $39.99 for one"
+   },
+   {
+    "product": "Vice Pro Soft (1 dozen)",
+    "retailer": "Walmart",
+    "price": 38.97,
+    "pack_size": 12,
+    "url": "https://www.walmart.com/ip/Vice-Golf-Pro-Soft-White-Golf-Ball-1-Dozen/271826921",
+    "note": "Free shipping, 90-day returns"
+   },
+   {
+    "product": "Titleist Pro V1x pre-owned (Reload, 12 count)",
+    "retailer": "Walmart",
+    "price": 39.49,
+    "pack_size": 12,
+    "url": "",
+    "note": "Down from $49.99"
+   },
+   {
+    "product": "Kirkland Signature Performance+ V3.0 (2 dozen)",
+    "retailer": "Costco warehouse",
+    "price": 29.99,
+    "pack_size": 24,
+    "url": "https://ballcaddie.com/blog/how-much-do-golf-balls-cost",
+    "note": "Membership required; price checked in November 2026. $39.99 shipped"
+   },
+   {
+    "product": "Amazon Basics Core Soft (1 dozen)",
+    "retailer": "Amazon",
+    "price": 14.49,
+    "pack_size": 12,
+    "url": "",
+    "note": "From a Forbes report (Oct 2025), not a live listing"
+   }
+  ],
+  "caveats": [
+   "The Kirkland price is a warehouse price checked in November 2026. Stores vary, and it needs a membership.",
+   "Prices marked ~ are estimates. Others are list prices seen in November and December 2026.",
+   "Snell, Wilson, Mizuno, Seed Golf and Walmart's balls were not researched in depth.",
+   "Some sources carry late-2026 dates; model years may have moved on. Check each model's current generation before buying.",
+   "Kirkland's current maker and the 3-piece vs 4-piece construction are unconfirmed.",
+   "Fast, skilled players (+3 to +4 handicap, 113–120 mph) found the 2025 Kirkland a noticeable downgrade (~2950 rpm driver spin vs ~2400 for Tour B X).",
+   "Quality and value scores are judgment, not measured values; use them to rank, not as precise numbers.",
+   "Prices for refinished or prior-generation Pro V1 on Amazon and for used Vice Pro Soft were not captured."
+  ],
+  "sources": [
+   {
+    "title": "MyGolfSpy: 2026 golf ball test, 48 balls",
+    "url": "https://mygolfspy.com/buyers-guides/golf-balls/2026-mygolfspy-golf-ball-test/"
+   },
+   {
+    "title": "MyGolfSpy: do premium golf balls go farther?",
+    "url": "https://mygolfspy.com/news-opinion/do-premium-golf-balls-go-farther-2026-robot-test-data/"
+   },
+   {
+    "title": "MyGolfSpy: 2026 greenside spin rankings",
+    "url": "https://mygolfspy.com/news-opinion/which-golf-balls-spin-the-most-around-the-greens-2026-greenside-spin-rankings/"
+   },
+   {
+    "title": "MyGolfSpy: best golf balls 2026",
+    "url": "https://mygolfspy.com/news-opinion/best-golf-balls-2026-our-test-winners/"
+   },
+   {
+    "title": "MyGolfSpy: best value golf ball of 2025",
+    "url": "https://mygolfspy.com/buyers-guide/this-is-the-best-value-golf-ball-of-2025/"
+   },
+   {
+    "title": "BallCaddie: golf ball prices, November 2026",
+    "url": "https://ballcaddie.com/blog/how-much-do-golf-balls-cost"
+   },
+   {
+    "title": "Titleist: Pro V1",
+    "url": "https://www.titleist.com/product/pro-v1/005PV1T.html"
+   },
+   {
+    "title": "Vice Golf: Vice Pro",
+    "url": "https://www.vicegolf.com/golf-balls/vice-golf-pro-white"
+   },
+   {
+    "title": "Walmart: Vice Pro Soft",
+    "url": "https://www.walmart.com/ip/Vice-Golf-Pro-Soft-White-Golf-Ball-1-Dozen/271826921"
+   }
+  ],
+  "price_source": "live",
+  "coverage": {
+   "brands": [
+    {
+     "brand": "Titleist",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Callaway",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "TaylorMade",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Bridgestone",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Srixon",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Costco Kirkland Signature",
+     "segment": "store brand",
+     "status": "seen"
+    },
+    {
+     "brand": "Walmart",
+     "segment": "budget",
+     "status": "estimate"
+    },
+    {
+     "brand": "Vice",
+     "segment": "enthusiast",
+     "status": "seen"
+    },
+    {
+     "brand": "Snell Golf",
+     "segment": "enthusiast",
+     "status": "estimate"
+    },
+    {
+     "brand": "Wilson",
+     "segment": "mainstream",
+     "status": "estimate"
+    },
+    {
+     "brand": "Mizuno",
+     "segment": "enthusiast",
+     "status": "estimate"
+    },
+    {
+     "brand": "Maxfli",
+     "segment": "enthusiast",
+     "status": "seen"
+    },
+    {
+     "brand": "Costco/Amazon recycled",
+     "segment": "eco/niche",
+     "status": "missing"
+    },
+    {
+     "brand": "Seed Golf",
+     "segment": "eco/niche",
+     "status": "estimate"
+    }
+   ],
+   "found_in_research": [
+    "Amazon Basics",
+    "Various resellers"
+   ],
+   "added_in_check": [
+    "Snell Golf"
+   ]
+  }
+ }
+}

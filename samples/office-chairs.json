@@ -1,0 +1,1843 @@
+{
+ "expertise": "intermediate",
+ "saved_at": "2026-12-10T18:14:52.453Z",
+ "report": {
+  "generated_at": "2026-12-10",
+  "category": "Office chairs",
+  "scope": "Ergonomic task chairs for desk work: mesh and upholstered office chairs, plus the gaming chairs shoppers cross-shop. Stools, kneeling chairs and saddle chairs are excluded.",
+  "primer": {
+   "what_it_is": "An ergonomic task chair is built to be adjusted to your body for long desk sessions. It suits home offices and anyone sitting more than four hours a day.",
+   "must_haves": [
+    {
+     "feature": "Adjustable seat height and seat depth",
+     "why": "Depth keeps the seat edge off your calves. Many sub-$300 chairs lack it."
+    },
+    {
+     "feature": "Adjustable lumbar support",
+     "why": "Should move up and down, or follow you as you recline."
+    },
+    {
+     "feature": "Synchro-tilt recline",
+     "why": "Back and seat tilt together so you aren't pitched forward. Look for a tension knob and tilt lock."
+    },
+    {
+     "feature": "Adjustable arms",
+     "why": "Height and width at minimum. Better chairs add depth and pivot (4D arms)."
+    },
+    {
+     "feature": "Weight rating and warranty that match your use",
+     "why": "CR and BIFMA-style testing are signals of this."
+    }
+   ],
+   "premium_features": [
+    {
+     "feature": "Auto-adjusting recline",
+     "why": "Senses weight and posture with no dials. Humanscale Freedom is the example."
+    },
+    {
+     "feature": "Premium mesh or pixelated seats",
+     "why": "Better pressure relief over 8+ hours. Embody and Aeron are examples."
+    },
+    {
+     "feature": "Long warranties (10–12 years, 24/7 rated)",
+     "why": "Signals commercial-grade parts."
+    },
+    {
+     "feature": "Sizing options",
+     "why": "Aeron comes in A, B and C. Fit matters more than features for very tall, short or heavy users."
+    }
+   ],
+   "avoid": [
+    {
+     "thing": "\"Ergonomic\" listing with no seat-depth or tilt-lock spec",
+     "why": "The word is unregulated."
+    },
+    {
+     "thing": "Gaming-style chairs sold as ergonomic",
+     "why": "Mostly foam bucket seats with a pillow."
+    },
+    {
+     "thing": "Fixed arms and a single lever",
+     "why": "They can't be fitted to you."
+    },
+    {
+     "thing": "One-year warranties on chairs priced like long-warranty ones",
+     "why": "The Costco Metrex example carried one year."
+    }
+   ]
+  },
+  "verdict": {
+   "headline": "Buy a refurbished Steelcase Leap V2 at $525 or less; it sits at the sweet spot.",
+   "signal": "BUY_NOW",
+   "confidence": "Medium. Few prices were seen at stores; most are estimates and price histories were not verified.",
+   "reasoning": "Refurbished Leap V2 units run $475–575, which is typical and near the $525 buy-under, so waiting buys little. Enthusiasts and used-market consensus rate it the best chair per dollar. It costs about $48 per year of life, versus about $50 for the IKEA Markus and about $116 for a new Aeron.",
+   "price_watch_summary": "Leap refurbished is typical now; wait only if above $575. Leap new-old-stock is on sale at $1,149 (was $1,526). Markus is at its $299.99 target and rarely discounts. Aeron price is unverified; watch Holiday and Labor Day sales."
+  },
+  "recommendation": {
+   "action": "BUY_NOW",
+   "product": "Steelcase Leap V2 (refurbished)",
+   "retailer": "Vetted refurbishers such as Madison Seating, Crandall Office or Conklin",
+   "current_price": null,
+   "usual_low": 475,
+   "usual_high": 575,
+   "strike_price": 525,
+   "pack_size": 1,
+   "strike_unit_price": 525,
+   "wait_for": "",
+   "why": "Refurbished Leap V2 usually runs $475–575 (no single listing price seen), so buy at $525 or less and confirm the warranty, cylinder and foam condition."
+  },
+  "normalization": {
+   "unit": "chair, judged by cost per year of expected service (dollars per 1,000 seat-hours)",
+   "unit_short": "chair",
+   "unit_rationale": "Sticker price misleads because it ignores lifespan and hours of use. Assumes 2,000 seat-hours a year for a home office, with life capped at the lower of warranty and realistic life.",
+   "quality_adjustment": "All unit prices here are dollars per chair (one chair per pack). Cost per year converts that price using realistic life: commercial premium ~12 years, mid-tier ~5, budget DTC ~3–4, basic ~1–2. These life estimates are untested. The fit-and-adjustability multiplier runs 0.6–1.0 by verifiable adjustments, with a 0.7 floor for chairs that don't fit your body; it is a rule of thumb, not a published standard.",
+   "formula": "Adjusted cost per year = (price ÷ realistic life) ÷ fit-and-adjustability multiplier. At 2,000 seat-hours a year, dollars per 1,000 seat-hours = cost per year ÷ 2.",
+   "bands": [
+    {
+     "label": "Basic",
+     "low": 50,
+     "high": 150,
+     "verdict": "About $25–75 per year of life. Spare or guest chair only; foam flattens within a year or two."
+    },
+    {
+     "label": "Budget ergonomic",
+     "low": 190,
+     "high": 330,
+     "verdict": "About $50–80 per year. Real height, lumbar and tilt features; watch for chairs that skip seat depth."
+    },
+    {
+     "label": "Mid-range",
+     "low": 330,
+     "high": 600,
+     "verdict": "About $70–140 per year. Better adjustment ranges; best near $486 (HON) or $329 (Branch Lite)."
+    },
+    {
+     "label": "Refurbished premium",
+     "low": 475,
+     "high": 1100,
+     "verdict": "About $48–90 per year. Premium engineering at mid-tier prices; best value overall."
+    },
+    {
+     "label": "New premium",
+     "low": 1000,
+     "high": 1800,
+     "verdict": "About $100–150 per year. Full warranty and current finishes; worth it for 8+ hour days or back problems."
+    }
+   ],
+   "size_economics": "Two-packs and bundles don't save money: the Sihoo Pro V2 two-pack at $958.99 is about $480 per chair, more than a single Sihoo C300 at $329."
+  },
+  "diminishing_returns": {
+   "knee_unit_price": 475,
+   "knee_example": "Sweet spot is about $300–500 per chair (about $50 per year of life): a refurbished Steelcase Leap V2 at about $475, or an IKEA Markus at $299.99.",
+   "below_knee": "You give up seat depth, real lumbar adjustment, 4D arms and durability.",
+   "above_knee": "Money buys better pressure relief, auto-adjusting recline, sizing options, a 12-year warranty and resale value. Worth it mainly if you sit 8+ hours daily or have back problems.",
+   "curve": [
+    {
+     "unit_price": 50,
+     "quality": 15,
+     "label": "Basic (Costco $49.97)"
+    },
+    {
+     "unit_price": 150,
+     "quality": 30,
+     "label": null
+    },
+    {
+     "unit_price": 194,
+     "quality": 45,
+     "label": null
+    },
+    {
+     "unit_price": 300,
+     "quality": 66,
+     "label": "Budget ergonomic (IKEA Markus)"
+    },
+    {
+     "unit_price": 475,
+     "quality": 82,
+     "label": "Sweet spot (refurbished Leap V2)"
+    },
+    {
+     "unit_price": 700,
+     "quality": 86,
+     "label": null
+    },
+    {
+     "unit_price": 1149,
+     "quality": 92,
+     "label": null
+    },
+    {
+     "unit_price": 1395,
+     "quality": 95,
+     "label": "New premium (Aeron)"
+    },
+    {
+     "unit_price": 1800,
+     "quality": 97,
+     "label": null
+    }
+   ]
+  },
+  "awards": {
+   "best_overall": {
+    "product": "Steelcase Leap V2 (new-old-stock, Crandall Office)",
+    "why": "Best of class at $1,149 (was $1,526) at Crandall Office; target $1,150 or below, or a new Aeron at that price."
+   },
+   "best_value": {
+    "product": "Steelcase Leap V2 (refurbished)",
+    "why": "$475–575 refurbished, about $48 per year of life; sits at the sweet spot. Buy at $525 or less."
+   },
+   "best_budget": {
+    "product": "IKEA Markus",
+    "why": "$299.99 with a 10-year warranty and 276 lb test load; the safest budget buy, rarely discounted."
+   },
+   "best_premium": {
+    "product": "Herman Miller Aeron",
+    "why": "About $1,395 new; the long-term pick if sized correctly, with mesh for people who run hot."
+   },
+   "best_for_beginners": {
+    "product": "IKEA Markus",
+    "why": "Safe, simple $299.99 entry point with a 10-year warranty; Branch Lite at $329 is the alternative."
+   },
+   "longest_lasting": {
+    "product": "Herman Miller Aeron",
+    "why": "Commercial premium chair with about 12 years realistic life and a 12-year warranty."
+   },
+   "avoid": {
+    "product": "Gaming chairs at $500–800",
+    "why": "Foam bucket seats and pillows, mostly no seat-depth adjustment; a refurbished Leap costs the same and is far better."
+   }
+  },
+  "spec_criteria": [
+   {
+    "spec": "Seat depth adjustment",
+    "weight": 30,
+    "what_good_looks_like": "Adjustable seat depth so the seat edge stays off your calves",
+    "how_to_check": "Check the spec sheet or listing bullet list",
+    "why_it_matters": "Many sub-$300 chairs lack it, and it is the main thing cheaper chairs give up"
+   },
+   {
+    "spec": "Synchro-tilt with tilt lock and tension control",
+    "weight": 20,
+    "what_good_looks_like": "Back and seat tilt together, with a tension knob and a tilt lock",
+    "how_to_check": "The product page lists it",
+    "why_it_matters": "Keeps you from being pitched forward when you recline"
+   },
+   {
+    "spec": "Warranty length and 24/7 rating",
+    "weight": 15,
+    "what_good_looks_like": "10-12 year warranty and a 24/7 rating, which signal commercial-grade parts",
+    "how_to_check": "Printed on the manufacturer page",
+    "why_it_matters": "Warranty is a proxy for expected life; one-year warranties on pricey chairs are a red flag"
+   },
+   {
+    "spec": "Arm adjustability, 3D or 4D",
+    "weight": 10,
+    "what_good_looks_like": "Height and width at minimum; better chairs add depth and pivot (4D)",
+    "how_to_check": "The listing states it",
+    "why_it_matters": "Fixed arms with a single lever can't be fitted to you"
+   },
+   {
+    "spec": "Lumbar adjustment, height and depth",
+    "weight": 10,
+    "what_good_looks_like": "Moves up and down, or follows you as you recline",
+    "how_to_check": "Visible in photos and specs",
+    "why_it_matters": "Real lumbar adjustment is one of the things cheaper chairs give up"
+   },
+   {
+    "spec": "Weight rating",
+    "weight": 5,
+    "what_good_looks_like": "A rating that comfortably covers your weight; 300-400 lb covers more people than 276 lb",
+    "how_to_check": "Check the listed rating against your weight",
+    "why_it_matters": "A lower rating covers fewer people"
+   },
+   {
+    "spec": "Reseller refurbishment terms (for used)",
+    "weight": 10,
+    "what_good_looks_like": "New cylinder, foam and arm pads, plus a stated warranty",
+    "how_to_check": "Read the specific reseller's terms",
+    "why_it_matters": "Refurb quality and warranty vary by seller"
+   }
+  ],
+  "marketing_noise": [
+   {
+    "claim": "Ergonomic",
+    "reality": "The word is unregulated; Consumer Reports' ergonomist says adjustability is what matters"
+   },
+   {
+    "claim": "Memory foam",
+    "reality": "Most foam decompresses similarly"
+   },
+   {
+    "claim": "Racing-style and RGB",
+    "reality": "Looks only; doesn't predict ergonomic quality"
+   },
+   {
+    "claim": "BIFMA claims on Amazon listings",
+    "reality": "Meaningless without a certificate"
+   },
+   {
+    "claim": "Lifetime warranty",
+    "reality": "Meaningless with no stated terms"
+   }
+  ],
+  "value_traps": [
+   {
+    "trap": "Gaming chairs at $500-800",
+    "why_it_looks_good": "Look premium and carry big brand names",
+    "why_it_isnt": "Foam bucket seats and pillows, mostly no seat-depth adjustment",
+    "instead": "A refurbished Leap for the same money; also skip the $1,500 Embody-based gaming variant"
+   },
+   {
+    "trap": "Costco $49.97 chair",
+    "why_it_looks_good": "Looks like a steal; a tracker shows a regular price of $99.99",
+    "why_it_isnt": "Short life expected; another Costco chair carried a one-year warranty",
+    "instead": "Use only as a short-term spare; for daily use buy IKEA Markus or a refurbished Leap"
+   },
+   {
+    "trap": "HON Ignition 2.0 at $589",
+    "why_it_looks_good": "24/7-rated commercial chair",
+    "why_it_isnt": "At that price it competes with a refurbished Leap, which is far better",
+    "instead": "Buy HON at $486 or less, or a refurbished Leap"
+   },
+   {
+    "trap": "Autonomous or Branch Pro at full price",
+    "why_it_looks_good": "Well-reviewed mid-range chairs at $499",
+    "why_it_isnt": "Cost nearly what a refurbished Leap costs, for shorter expected life",
+    "instead": "Buy only on sale, or get a refurbished Leap"
+   },
+   {
+    "trap": "Two-packs and bundles",
+    "why_it_looks_good": "Bundle pricing seems like a discount",
+    "why_it_isnt": "The Sihoo Pro V2 two-pack at $958.99 is about $480 each, more than a single Sihoo C300 at $329",
+    "instead": "Buy a single Sihoo C300"
+   },
+   {
+    "trap": "New Aeron at full price",
+    "why_it_looks_good": "Long-term pick if sized correctly",
+    "why_it_isnt": "Waiting for a sale or buying refurbished saves $500-900",
+    "instead": "Wait for a sale or buy refurbished"
+   }
+  ],
+  "tiers": [
+   {
+    "tier": "Basic",
+    "price_range": "$50-150",
+    "unit_price_range": "About $25-75 per year of life",
+    "who_its_for": "Spare or guest chair",
+    "representative_brands": [
+     "Costco True Innovations",
+     "Mainstays",
+     "Realspace"
+    ],
+    "verdict": "A seat and wheels; foam can flatten within a year or two"
+   },
+   {
+    "tier": "Budget ergonomic",
+    "price_range": "$190-330",
+    "unit_price_range": "About $50-80 per year",
+    "who_its_for": "Buyers wanting real adjustments at low cost",
+    "representative_brands": [
+     "Workpro",
+     "IKEA Markus",
+     "Sihoo"
+    ],
+    "verdict": "Adds real seat height, lumbar and tilt features; IKEA Markus is best value on its 10-year warranty; watch for chairs skipping seat depth"
+   },
+   {
+    "tier": "Mid-range",
+    "price_range": "$330-600",
+    "unit_price_range": "About $70-140 per year",
+    "who_its_for": "Buyers wanting wider adjustment ranges and some commercial-grade parts",
+    "representative_brands": [
+     "Branch",
+     "Autonomous",
+     "HON",
+     "Secretlab",
+     "FlexiSpot"
+    ],
+    "verdict": "Best value is HON Ignition 2.0 near $486 or Branch Lite at $329; watch for gaming chairs priced here"
+   },
+   {
+    "tier": "Refurbished premium",
+    "price_range": "$475-1,100",
+    "unit_price_range": "About $48-90 per year",
+    "who_its_for": "Most readers; heavy daily sitters",
+    "representative_brands": [
+     "Steelcase Leap V2",
+     "Herman Miller Embody"
+    ],
+    "verdict": "Premium engineering at mid-tier prices; best value is the refurbished Leap V2; watch for sellers who don't state warranty or cylinder replacement"
+   },
+   {
+    "tier": "New premium",
+    "price_range": "$1,000-1,800",
+    "unit_price_range": "About $100-150 per year",
+    "who_its_for": "Buyers wanting a full warranty, current finishes and returns",
+    "representative_brands": [
+     "Herman Miller Aeron",
+     "Humanscale Freedom",
+     "Steelcase Leap",
+     "Steelcase Gesture"
+    ],
+    "verdict": "Best on sale; watch for list-price inflation; Crandall's $1,149 new-old-stock Leap is the better deal"
+   }
+  ],
+  "consensus": {
+   "expert_view": "Wirecutter calls the Steelcase Gesture the best office chair for most people; Wired picks the Branch Ergonomic Chair Pro. Consumer Reports' ergonomist says adjustability matters more than 'ergonomic' branding, and CR names three budget picks at $300 or less (Branch, IKEA, Staples) plus a stretch pick near $500.",
+   "community_view": "A refurbished Steelcase Leap V2 at about $475-575 is the best chair per dollar. The Aeron is the long-term pick if sized correctly, and the Sihoo Doro C300 at about $329 is the budget favorite. Skip $1,500+ gaming chairs. Owners pick the Leap for a padded seat and flexing back, the Aeron for mesh if you run hot.",
+   "where_they_disagree": "Wirecutter and CR rate budget and mid-tier chairs highly; enthusiasts say only used commercial chairs deliver premium ergonomics at a mid-tier price."
+  },
+  "price_segments": {
+   "dimension": "Quality tier",
+   "why": "Warranty, durability and adjustability track tier more closely than any single spec, and buyers pick the tier before the brand.",
+   "segments": [
+    {
+     "label": "Basic",
+     "price_low": 50,
+     "price_high": 150,
+     "typical_price": null,
+     "unit_price_range": "~$25-75 per year of life",
+     "what_you_get": "A seat and wheels",
+     "best_pick": "Costco True Innovations mesh chair",
+     "watch_out": "Foam that flattens within a year or two; best only as a spare or guest chair"
+    },
+    {
+     "label": "Budget ergonomic",
+     "price_low": 190,
+     "price_high": 330,
+     "typical_price": null,
+     "unit_price_range": "~$50-80 per year of life",
+     "what_you_get": "Real seat height, lumbar and tilt features",
+     "best_pick": "IKEA Markus",
+     "watch_out": "Chairs that skip seat depth"
+    },
+    {
+     "label": "Mid-range",
+     "price_low": 330,
+     "price_high": 600,
+     "typical_price": null,
+     "unit_price_range": "~$70-140 per year of life",
+     "what_you_get": "Better adjustment ranges and some commercial-grade parts",
+     "best_pick": "HON Ignition 2.0",
+     "watch_out": "Gaming chairs priced here"
+    },
+    {
+     "label": "Refurbished premium",
+     "price_low": 475,
+     "price_high": 1100,
+     "typical_price": null,
+     "unit_price_range": "~$48-90 per year of life",
+     "what_you_get": "Premium engineering at mid-tier prices",
+     "best_pick": "Steelcase Leap V2 (refurbished)",
+     "watch_out": "Sellers who don't state the warranty or cylinder replacement"
+    },
+    {
+     "label": "New premium",
+     "price_low": 1000,
+     "price_high": 1800,
+     "typical_price": null,
+     "unit_price_range": "~$100-150 per year of life",
+     "what_you_get": "A full warranty, current finishes and returns",
+     "best_pick": "Steelcase Leap V2 (new-old-stock)",
+     "watch_out": "List-price inflation; Crandall's $1,149 new-old-stock Leap is the better deal"
+    }
+   ]
+  },
+  "brands": [
+   {
+    "brand": "Herman Miller (MillerKnoll)",
+    "positioning": "Premium",
+    "summary": "Makes Aeron, Embody, Sayl and Cosm.",
+    "pros": [
+     "12-year warranty",
+     "Resale value",
+     "Sizing options"
+    ],
+    "cons": [
+     "Price",
+     "Gaming line not worth the premium"
+    ],
+    "price_range": "$900-1,800",
+    "best_for": "People who sit 8+ hours a day",
+    "verdict": "Buy refurbished."
+   },
+   {
+    "brand": "Steelcase",
+    "positioning": "Premium",
+    "summary": "Makes Leap and Gesture; Wirecutter's top pick is the Gesture.",
+    "pros": [
+     "Excellent for most body types",
+     "Strong refurb supply"
+    ],
+    "cons": [
+     "New pricing",
+     "Leap is not mesh"
+    ],
+    "price_range": "$1,100-1,500 new, $475-575 refurbished",
+    "best_for": "Most buyers via used or new-old-stock",
+    "verdict": "Best-of-class pick. Buy used or new-old-stock."
+   },
+   {
+    "brand": "Humanscale",
+    "positioning": "Premium specialist",
+    "summary": "Auto-adjusting recline with no dials.",
+    "pros": [
+     "No fiddling with dials"
+    ],
+    "cons": [
+     "Weight-sensitive recline doesn't suit everyone",
+     "Pricey"
+    ],
+    "price_range": "$1,299 with headrest",
+    "best_for": "People who want zero fiddling",
+    "verdict": "For people who want zero fiddling."
+   },
+   {
+    "brand": "Haworth",
+    "positioning": "Premium commercial",
+    "summary": "Fern is a flexible-suspension chair; Zody is similar.",
+    "pros": [],
+    "cons": [],
+    "price_range": "~$1,000-1,200",
+    "best_for": "",
+    "verdict": "Sit in one first."
+   },
+   {
+    "brand": "Branch",
+    "positioning": "DTC mainstream",
+    "summary": "Top of Wired's list, and Consumer Reports rates its budget range.",
+    "pros": [
+     "Reasonable warranty",
+     "Fast shipping"
+    ],
+    "cons": [
+     "Shorter-lived than commercial chairs"
+    ],
+    "price_range": "$329-500",
+    "best_for": "Beginners (Lite at $329)",
+    "verdict": "Good on sale."
+   },
+   {
+    "brand": "Autonomous",
+    "positioning": "DTC",
+    "summary": "Claims a lifetime warranty, but terms could not be verified.",
+    "pros": [
+     "300 lb rating"
+    ],
+    "cons": [
+     "Unverified lifetime warranty terms"
+    ],
+    "price_range": "~$499",
+    "best_for": "",
+    "verdict": "Only on sale."
+   },
+   {
+    "brand": "Secretlab",
+    "positioning": "Gaming-aesthetic mainstream",
+    "summary": "Gaming-style chair with a strong build and warranty reputation.",
+    "pros": [
+     "Build and warranty reputation"
+    ],
+    "cons": [
+     "Foam seats",
+     "Gaming design"
+    ],
+    "price_range": "$449-799",
+    "best_for": "Gamers who value looks",
+    "verdict": "For gamers who value looks."
+   },
+   {
+    "brand": "Razer / Corsair",
+    "positioning": "Gaming mainstream",
+    "summary": "Gaming chairs, mostly not recommended for ergonomics.",
+    "pros": [],
+    "cons": [
+     "Not ergonomic-focused"
+    ],
+    "price_range": "Razer ~$500-650",
+    "best_for": "",
+    "verdict": "Mostly not recommended for ergonomics."
+   },
+   {
+    "brand": "HON",
+    "positioning": "Commercial mainstream",
+    "summary": "24/7-rated models, widely sold at Staples, Office Depot and Walmart.",
+    "pros": [
+     "Durable",
+     "Widely sold"
+    ],
+    "cons": [
+     "Configuration-dependent pricing"
+    ],
+    "price_range": "$486-589",
+    "best_for": "",
+    "verdict": "Good commercial value near $486."
+   },
+   {
+    "brand": "Sihoo",
+    "positioning": "Budget DTC",
+    "summary": "Strong reputation in value polls.",
+    "pros": [
+     "Features per dollar"
+    ],
+    "cons": [
+     "3-year warranty"
+    ],
+    "price_range": "~$329",
+    "best_for": "Budget buyers wanting a new chair",
+    "verdict": "Best new chair under $400."
+   },
+   {
+    "brand": "FlexiSpot",
+    "positioning": "Budget DTC",
+    "summary": "Claims a 10-year warranty; sold at Office Depot, Best Buy and Target.",
+    "pros": [
+     "10-year warranty claim"
+    ],
+    "cons": [],
+    "price_range": "~$250-350",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Hbada",
+    "positioning": "Budget Amazon brand",
+    "summary": "Newer and less proven.",
+    "pros": [],
+    "cons": [
+     "Less proven"
+    ],
+    "price_range": "~$160-350",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "IKEA",
+    "positioning": "Budget",
+    "summary": "Markus has a 10-year warranty and 276 lb rating; it rarely discounts.",
+    "pros": [
+     "10-year warranty",
+     "276 lb test load"
+    ],
+    "cons": [
+     "Seat-depth adjustment unconfirmed"
+    ],
+    "price_range": "$299.99",
+    "best_for": "Beginners",
+    "verdict": "The safest budget buy."
+   },
+   {
+    "brand": "Staples / Union & Scale / Workpro",
+    "positioning": "Store brand",
+    "summary": "Consumer Reports includes a Staples model in its budget picks.",
+    "pros": [
+     "Low entry price"
+    ],
+    "cons": [
+     "Shorter life"
+    ],
+    "price_range": "From $194",
+    "best_for": "",
+    "verdict": ""
+   },
+   {
+    "brand": "Office Depot / Costco / Walmart / Target / Amazon Basics",
+    "positioning": "Store brand, basic grade",
+    "summary": "Realspace, True Innovations, Mainstays, Room Essentials and Amazon Basics; rotating models.",
+    "pros": [],
+    "cons": [
+     "Short life",
+     "Rotating models"
+    ],
+    "price_range": "$50-150",
+    "best_for": "",
+    "verdict": "Short-term chairs only."
+   },
+   {
+    "brand": "Neutral Posture",
+    "positioning": "Niche specialist",
+    "summary": "Niche brand with sizing options; not researched.",
+    "pros": [
+     "Sizing options"
+    ],
+    "cons": [],
+    "price_range": "~$900+",
+    "best_for": "Unusual sizes",
+    "verdict": "A specialist option for unusual sizes."
+   },
+   {
+    "brand": "Liquidator-sourced used Herman Miller and Steelcase",
+    "positioning": "Used sourcing channel",
+    "summary": "A sourcing channel, not a brand. Chairs carry Herman Miller and Steelcase reputations, but the seller decides the experience.",
+    "pros": [
+     "Premium chairs at the knee price or below",
+     "Parts and repair knowledge widely available",
+     "Strong community support (r/OfficeChairs)"
+    ],
+    "cons": [
+     "Little or no warranty or return protection",
+     "Inconsistent grading and photos",
+     "Sizing and configuration luck",
+     "Possible counterfeit or mismatched parts on marketplace listings"
+    ],
+    "price_range": "~$300-600 for Leap or Gesture-class chairs; higher for Aerons",
+    "best_for": "Hands-on buyers who can inspect a chair in person and know their Aeron size",
+    "verdict": "Worth it if you can test the chair in person and the price is $450 or less; otherwise pay more for a vetted refurbisher's warranty."
+   }
+  ],
+  "products": [
+   {
+    "name": "Herman Miller Aeron",
+    "brand": "Herman Miller",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "seen",
+    "street_price": 1395,
+    "pack_size": 1,
+    "unit_price": 1395,
+    "quality_score": 92,
+    "value_score": 38,
+    "historical_low": null,
+    "usual_low": 1300,
+    "usual_high": 1500,
+    "typical_sale": "Holiday and Labor Day sales; refurbished sellers advertise up to 50% off",
+    "buy_under": 1100,
+    "where_to_buy": [
+     "Herman Miller direct",
+     "Design Within Reach"
+    ],
+    "pros": [
+     "12-year warranty",
+     "Sizing options A, B, C",
+     "Strong resale value",
+     "Mesh for people who run hot"
+    ],
+    "cons": [
+     "Price",
+     "Wrong size hurts fit"
+    ],
+    "best_for": "People sitting 8+ hours a day who size it correctly"
+   },
+   {
+    "name": "Herman Miller Embody",
+    "brand": "Herman Miller",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "estimate",
+    "street_price": 1800,
+    "pack_size": 1,
+    "unit_price": 1800,
+    "quality_score": 93,
+    "value_score": 28,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "12-year warranty",
+     "Pixelated seat for pressure relief"
+    ],
+    "cons": [
+     "~$1,800+ new"
+    ],
+    "best_for": "Long sitters; buy refurbished (~$1,100)"
+   },
+   {
+    "name": "Steelcase Leap V2 (new-old-stock, Crandall Office)",
+    "brand": "Steelcase",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "seen",
+    "street_price": 1149,
+    "pack_size": 1,
+    "unit_price": 1149,
+    "quality_score": 93,
+    "value_score": 62,
+    "historical_low": null,
+    "usual_low": 1150,
+    "usual_high": 1526,
+    "typical_sale": "Currently $1,149 down from $1,526",
+    "buy_under": 1150,
+    "where_to_buy": [
+     "Crandall Office"
+    ],
+    "pros": [
+     "Unopened 2026 unit",
+     "Padded seat, back flexes with you",
+     "Well below $1,526 list"
+    ],
+    "cons": [
+     "Not mesh",
+     "Still far above refurbished price"
+    ],
+    "best_for": "No-compromise buyers wanting new"
+   },
+   {
+    "name": "Steelcase Leap V2 (refurbished)",
+    "brand": "Steelcase",
+    "tier": "Refurbished premium",
+    "segment": "Refurbished premium",
+    "price_basis": "estimate",
+    "street_price": 525,
+    "pack_size": 1,
+    "unit_price": 525,
+    "quality_score": 90,
+    "value_score": 95,
+    "historical_low": null,
+    "usual_low": 475,
+    "usual_high": 575,
+    "typical_sale": "Holiday and Labor Day sales; Madison Seating advertised 'Holiday Sale, up to 50% off'",
+    "buy_under": 525,
+    "where_to_buy": [
+     "Madison Seating",
+     "Crandall Office",
+     "Conklin",
+     "BTOD",
+     "OfficeChairsUSA",
+     "Coggin"
+    ],
+    "pros": [
+     "Premium engineering at mid-tier price",
+     "12-year warranty commonly advertised",
+     "About $48 per year of life"
+    ],
+    "cons": [
+     "Condition and reseller terms vary",
+     "Not mesh"
+    ],
+    "best_for": "Most buyers; best value"
+   },
+   {
+    "name": "Steelcase Gesture",
+    "brand": "Steelcase",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "estimate",
+    "street_price": 1400,
+    "pack_size": 1,
+    "unit_price": 1400,
+    "quality_score": 91,
+    "value_score": 35,
+    "historical_low": null,
+    "usual_low": 1300,
+    "usual_high": 1500,
+    "typical_sale": "",
+    "buy_under": 1000,
+    "where_to_buy": [],
+    "pros": [
+     "Wirecutter's top pick since 2015",
+     "Fits most body types"
+    ],
+    "cons": [
+     "New pricing"
+    ],
+    "best_for": "Buyers wanting the testers' top pick"
+   },
+   {
+    "name": "Humanscale Freedom (with headrest)",
+    "brand": "Humanscale",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "seen",
+    "street_price": 1299,
+    "pack_size": 1,
+    "unit_price": 1299,
+    "quality_score": 88,
+    "value_score": 33,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Auto-adjusting recline, no dials",
+     "Headrest included"
+    ],
+    "cons": [
+     "Weight-sensitive recline doesn't suit everyone",
+     "Pricey"
+    ],
+    "best_for": "People who want zero fiddling"
+   },
+   {
+    "name": "Haworth Fern",
+    "brand": "Haworth",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "estimate",
+    "street_price": 1100,
+    "pack_size": 1,
+    "unit_price": 1100,
+    "quality_score": 84,
+    "value_score": 32,
+    "historical_low": null,
+    "usual_low": 1000,
+    "usual_high": 1200,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Commercial grade",
+     "Flexible suspension"
+    ],
+    "cons": [
+     "Price not confirmed",
+     "Feel is personal"
+    ],
+    "best_for": "Buyers who can sit in one first"
+   },
+   {
+    "name": "Haworth Zody",
+    "brand": "Haworth",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 82,
+    "value_score": 32,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Commercial grade"
+    ],
+    "cons": [
+     "Price not confirmed"
+    ],
+    "best_for": "Buyers cross-shopping the Fern"
+   },
+   {
+    "name": "Herman Miller Sayl / Cosm / Vantum (Logitech)",
+    "brand": "Herman Miller",
+    "tier": "Premium (new)",
+    "segment": "New premium",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 70,
+    "value_score": 25,
+    "historical_low": null,
+    "usual_low": 900,
+    "usual_high": 1500,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Herman Miller build"
+    ],
+    "cons": [
+     "Price not confirmed",
+     "Vantum is the gaming variant of Embody; skip"
+    ],
+    "best_for": "Skip the Vantum; consider Sayl or Cosm only if price fits"
+   },
+   {
+    "name": "Branch Ergonomic Chair Pro",
+    "brand": "Branch",
+    "tier": "Mid-range",
+    "segment": "Mid-range",
+    "price_basis": "estimate",
+    "street_price": 499,
+    "pack_size": 1,
+    "unit_price": 499,
+    "quality_score": 72,
+    "value_score": 55,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": 329,
+    "where_to_buy": [],
+    "pros": [
+     "Wired's top pick",
+     "Reasonable warranty",
+     "Fast shipping"
+    ],
+    "cons": [
+     "Shorter-lived than commercial chairs",
+     "Costs nearly a refurbished Leap at full price"
+    ],
+    "best_for": "Buyers who want a new DTC chair on sale"
+   },
+   {
+    "name": "Branch Ergonomic Chair Lite",
+    "brand": "Branch",
+    "tier": "Mid-range",
+    "segment": "Mid-range",
+    "price_basis": "seen",
+    "street_price": 329,
+    "pack_size": 1,
+    "unit_price": 329,
+    "quality_score": 66,
+    "value_score": 68,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": 329,
+    "where_to_buy": [
+     "Branch"
+    ],
+    "pros": [
+     "Starts at $329",
+     "Good beginner pick"
+    ],
+    "cons": [
+     "Shorter-lived than commercial chairs"
+    ],
+    "best_for": "Beginners"
+   },
+   {
+    "name": "Autonomous ErgoChair Pro",
+    "brand": "Autonomous",
+    "tier": "Mid-range",
+    "segment": "Mid-range",
+    "price_basis": "seen",
+    "street_price": 499,
+    "pack_size": 1,
+    "unit_price": 499,
+    "quality_score": 68,
+    "value_score": 45,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "300 lb rating",
+     "Media score 79/100 from 3 critics"
+    ],
+    "cons": [
+     "Lifetime warranty terms unverified",
+     "Shorter expected life than a refurbished Leap"
+    ],
+    "best_for": "Only on sale"
+   },
+   {
+    "name": "HON Ignition 2.0",
+    "brand": "HON",
+    "tier": "Mid-range",
+    "segment": "Mid-range",
+    "price_basis": "seen",
+    "street_price": 486,
+    "pack_size": 1,
+    "unit_price": 486,
+    "quality_score": 72,
+    "value_score": 62,
+    "historical_low": null,
+    "usual_low": 486,
+    "usual_high": 589,
+    "typical_sale": "",
+    "buy_under": 486,
+    "where_to_buy": [
+     "Walmart",
+     "Staples",
+     "Office Depot"
+    ],
+    "pros": [
+     "24/7-rated commercial chair",
+     "Durable"
+    ],
+    "cons": [
+     "Price depends heavily on options",
+     "At $589 a refurbished Leap is far better"
+    ],
+    "best_for": "Commercial value near $486"
+   },
+   {
+    "name": "Secretlab Titan Evo",
+    "brand": "Secretlab",
+    "tier": "Mid-range",
+    "segment": "Mid-range",
+    "price_basis": "seen",
+    "street_price": 529,
+    "pack_size": 1,
+    "unit_price": 529,
+    "quality_score": 55,
+    "value_score": 30,
+    "historical_low": null,
+    "usual_low": 529,
+    "usual_high": 634,
+    "typical_sale": "$50 off at Labor Day",
+    "buy_under": 450,
+    "where_to_buy": [],
+    "pros": [
+     "Build and warranty reputation"
+    ],
+    "cons": [
+     "Foam seat, gaming design",
+     "Mostly lacks seat-depth adjustment"
+    ],
+    "best_for": "Gamers who value looks"
+   },
+   {
+    "name": "Razer Iskur / Iskur V2",
+    "brand": "Razer",
+    "tier": "Mid-range",
+    "segment": "Mid-range",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 45,
+    "value_score": 20,
+    "historical_low": null,
+    "usual_low": 500,
+    "usual_high": 650,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [],
+    "cons": [
+     "Gaming chair, not recommended for ergonomics",
+     "Price not confirmed"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "FlexiSpot C7 / C7 Max",
+    "brand": "FlexiSpot",
+    "tier": "Mid-range",
+    "segment": "Mid-range",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 62,
+    "value_score": 65,
+    "historical_low": null,
+    "usual_low": 250,
+    "usual_high": 350,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Office Depot",
+     "Best Buy",
+     "Target"
+    ],
+    "pros": [
+     "10-year warranty"
+    ],
+    "cons": [
+     "Price not confirmed"
+    ],
+    "best_for": "Budget buyers wanting a long warranty"
+   },
+   {
+    "name": "IKEA Markus",
+    "brand": "IKEA",
+    "tier": "Budget",
+    "segment": "Budget ergonomic",
+    "price_basis": "seen",
+    "street_price": 299.99,
+    "pack_size": 1,
+    "unit_price": 299.99,
+    "quality_score": 64,
+    "value_score": 85,
+    "historical_low": null,
+    "usual_low": 299.99,
+    "usual_high": 299.99,
+    "typical_sale": "Rarely discounts",
+    "buy_under": 299.99,
+    "where_to_buy": [
+     "IKEA US"
+    ],
+    "pros": [
+     "10-year warranty",
+     "276 lb test load",
+     "About $50 per year"
+    ],
+    "cons": [
+     "Seat-depth adjustment unconfirmed",
+     "No premium pressure relief"
+    ],
+    "best_for": "Safest budget buy and beginners"
+   },
+   {
+    "name": "Sihoo Doro C300",
+    "brand": "Sihoo",
+    "tier": "Budget",
+    "segment": "Budget ergonomic",
+    "price_basis": "seen",
+    "street_price": 329,
+    "pack_size": 1,
+    "unit_price": 329,
+    "quality_score": 62,
+    "value_score": 60,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": 279,
+    "where_to_buy": [
+     "Amazon",
+     "Best Buy"
+    ],
+    "pros": [
+     "Budget favorite in value polls",
+     "Features per dollar"
+    ],
+    "cons": [
+     "3-year warranty",
+     "About $82 per year"
+    ],
+    "best_for": "Best new chair under $400"
+   },
+   {
+    "name": "Sihoo C300 Pro V2",
+    "brand": "Sihoo",
+    "tier": "Budget",
+    "segment": "Mid-range",
+    "price_basis": "estimate",
+    "street_price": 480,
+    "pack_size": 1,
+    "unit_price": 480,
+    "quality_score": 64,
+    "value_score": 40,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Amazon",
+     "Best Buy"
+    ],
+    "pros": [],
+    "cons": [
+     "Two-pack $958.99 implies ~$480 each, more than the C300"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Hbada E3 Pro / E3 Ultra",
+    "brand": "Hbada",
+    "tier": "Budget",
+    "segment": "Budget ergonomic",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 50,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": 160,
+    "usual_high": 350,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Amazon"
+    ],
+    "pros": [],
+    "cons": [
+     "Newer and less proven",
+     "Price not confirmed"
+    ],
+    "best_for": ""
+   },
+   {
+    "name": "Workpro Quantum 9000",
+    "brand": "Staples / Union & Scale / Workpro",
+    "tier": "Budget",
+    "segment": "Budget ergonomic",
+    "price_basis": "seen",
+    "street_price": 193.79,
+    "pack_size": 1,
+    "unit_price": 193.79,
+    "quality_score": 50,
+    "value_score": 70,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Amazon",
+     "Staples",
+     "Office Depot"
+    ],
+    "pros": [
+     "Cheapest real ergonomic option, from $193.79"
+    ],
+    "cons": [
+     "Shorter life"
+    ],
+    "best_for": "Cheapest path that isn't a mistake"
+   },
+   {
+    "name": "Costco True Innovations mesh chair",
+    "brand": "Costco (True Innovations)",
+    "tier": "Store brand and basic",
+    "segment": "Basic",
+    "price_basis": "seen",
+    "street_price": 49.97,
+    "pack_size": 1,
+    "unit_price": 49.97,
+    "quality_score": 20,
+    "value_score": 35,
+    "historical_low": 49.97,
+    "usual_low": null,
+    "usual_high": 99.99,
+    "typical_sale": "Tracker shows $49.97, down from $99.99",
+    "buy_under": null,
+    "where_to_buy": [
+     "Costco"
+    ],
+    "pros": [
+     "Very low price"
+    ],
+    "cons": [
+     "Expected life 1-2 years",
+     "Fails at higher sit-times",
+     "Membership required"
+    ],
+    "best_for": "Spare or guest chair"
+   },
+   {
+    "name": "Mainstays chair",
+    "brand": "Mainstays (Walmart)",
+    "tier": "Store brand and basic",
+    "segment": "Basic",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 15,
+    "value_score": 30,
+    "historical_low": null,
+    "usual_low": 70,
+    "usual_high": 150,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Walmart"
+    ],
+    "pros": [],
+    "cons": [
+     "Rated to 275 lb",
+     "Foam flattens within a year or two"
+    ],
+    "best_for": "Short-term use"
+   },
+   {
+    "name": "Realspace chair",
+    "brand": "Realspace (Office Depot)",
+    "tier": "Store brand and basic",
+    "segment": "Basic",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 15,
+    "value_score": 30,
+    "historical_low": null,
+    "usual_low": 70,
+    "usual_high": 150,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Office Depot"
+    ],
+    "pros": [],
+    "cons": [
+     "Basic grade"
+    ],
+    "best_for": "Short-term use"
+   },
+   {
+    "name": "Amazon Basics chair",
+    "brand": "Amazon Basics",
+    "tier": "Store brand and basic",
+    "segment": "Basic",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 15,
+    "value_score": 30,
+    "historical_low": null,
+    "usual_low": 70,
+    "usual_high": 150,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Amazon"
+    ],
+    "pros": [],
+    "cons": [
+     "Basic grade"
+    ],
+    "best_for": "Short-term use"
+   },
+   {
+    "name": "Room Essentials chair",
+    "brand": "Room Essentials (Target)",
+    "tier": "Store brand and basic",
+    "segment": "Basic",
+    "price_basis": "estimate",
+    "street_price": null,
+    "pack_size": 1,
+    "unit_price": null,
+    "quality_score": 15,
+    "value_score": 30,
+    "historical_low": null,
+    "usual_low": 70,
+    "usual_high": 150,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Target"
+    ],
+    "pros": [],
+    "cons": [
+     "Basic grade"
+    ],
+    "best_for": "Short-term use"
+   },
+   {
+    "name": "Neutral Posture chair",
+    "brand": "Neutral Posture",
+    "tier": "Store brand and basic",
+    "segment": "",
+    "price_basis": "estimate",
+    "street_price": 900,
+    "pack_size": 1,
+    "unit_price": 900,
+    "quality_score": 70,
+    "value_score": 25,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [],
+    "pros": [
+     "Sizing options"
+    ],
+    "cons": [
+     "Not researched",
+     "~$900+"
+    ],
+    "best_for": "Unusual body sizes"
+   },
+   {
+    "name": "Refurbished Herman Miller Aeron",
+    "brand": "Herman Miller",
+    "tier": "Used and refurbished",
+    "segment": "Refurbished premium",
+    "price_basis": "seen",
+    "street_price": 1499,
+    "pack_size": 1,
+    "unit_price": 1499,
+    "quality_score": 92,
+    "value_score": 55,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": 1499,
+    "typical_sale": "Madison Seating: up to 50% off refurbished Herman Miller (Holiday Sale)",
+    "buy_under": null,
+    "where_to_buy": [
+     "Madison Seating",
+     "Crandall Office",
+     "Conklin",
+     "BTOD",
+     "OfficeChairsUSA"
+    ],
+    "pros": [
+     "12-year warranty from most vetted resellers",
+     "Long-term pick if sized correctly"
+    ],
+    "cons": [
+     "~$1,499 at the high end",
+     "Verify reseller terms"
+    ],
+    "best_for": "Hot sleepers wanting mesh"
+   },
+   {
+    "name": "Refurbished Herman Miller Embody",
+    "brand": "Herman Miller",
+    "tier": "Used and refurbished",
+    "segment": "Refurbished premium",
+    "price_basis": "seen",
+    "street_price": 1100,
+    "pack_size": 1,
+    "unit_price": 1100,
+    "quality_score": 93,
+    "value_score": 50,
+    "historical_low": null,
+    "usual_low": null,
+    "usual_high": null,
+    "typical_sale": "",
+    "buy_under": null,
+    "where_to_buy": [
+     "Madison Seating",
+     "Crandall Office",
+     "Conklin",
+     "BTOD",
+     "OfficeChairsUSA"
+    ],
+    "pros": [
+     "12-year warranty from most vetted resellers"
+    ],
+    "cons": [
+     "About $90 per year"
+    ],
+    "best_for": "Long sitters wanting Embody for less"
+   },
+   {
+    "name": "Liquidator-sourced used Aeron / Leap V2 / Gesture",
+    "brand": "Herman Miller / Steelcase",
+    "tier": "Used and refurbished",
+    "segment": "Refurbished premium",
+    "price_basis": "estimate",
+    "street_price": 450,
+    "pack_size": 1,
+    "unit_price": 450,
+    "quality_score": 85,
+    "value_score": 80,
+    "historical_low": null,
+    "usual_low": 300,
+    "usual_high": 600,
+    "typical_sale": "",
+    "buy_under": 450,
+    "where_to_buy": [
+     "Local and regional liquidators",
+     "Off-lease dealers",
+     "Craigslist",
+     "Facebook Marketplace",
+     "eBay",
+     "Government surplus auctions"
+    ],
+    "pros": [
+     "Premium engineering at budget money, ~$45 per year",
+     "Strong resale value"
+    ],
+    "cons": [
+     "Warranty often 30 days or none",
+     "Condition varies",
+     "May need new cylinder, foam or arm pads",
+     "Counterfeit or mismatched parts possible"
+    ],
+    "best_for": "Hands-on buyers who can inspect in person and know their Aeron size"
+   }
+  ],
+  "deal_intelligence": {
+   "volatility": "Prices for premium chairs swing widely by seller and condition. Budget chairs like the IKEA Markus barely move. HON varies $486-589 by configuration. Price histories were not verified.",
+   "sale_cadence": [
+    {
+     "event": "Holiday Sale",
+     "timing": "December",
+     "typical_depth": "Up to 50% off refurbished Herman Miller (Madison Seating ad, no specific price)"
+    },
+    {
+     "event": "Labor Day",
+     "timing": "September",
+     "typical_depth": "$50 off Secretlab; refurbishers advertise deep discounts"
+    },
+    {
+     "event": "Herman Miller seasonal sales",
+     "timing": "Seasonal; dates not confirmed",
+     "typical_depth": ""
+    }
+   ],
+   "best_time_to_buy": "Refurbished Leap V2 at or under $525; wait if above $575. Holiday and Labor Day sales are when refurbishers advertise deep discounts.",
+   "patience_payoff": "A new Aeron on sale or refurbished saves $500-900 versus full price. Most others gain little by waiting.",
+   "discount_honesty": "Costco's $49.97 is shown against a $99.99 regular price by a tracker, not by Costco. Crandall's $1,149 Leap is a genuine drop from $1,526 list. Madison's 'up to 50% off' has no specific price."
+  },
+  "purchase_paths": [
+   {
+    "name": "Cheapest path that isn't a mistake",
+    "goal": "Lowest cost for a real ergonomic chair",
+    "total_cost": 300,
+    "items": [
+     {
+      "item": "IKEA Markus (Vissle dark gray)",
+      "price": 299.99,
+      "why": "10-year warranty, 276 lb test load"
+     },
+     {
+      "item": "Alternative: Workpro Quantum 9000",
+      "price": 193.79,
+      "why": "Cheaper if you accept a shorter life"
+     }
+    ],
+    "rationale": "Markus is the safest budget buy.",
+    "tradeoff": "Gives up seat-depth adjustment (unconfirmed, check the spec sheet) and premium pressure relief."
+   },
+   {
+    "name": "Best-value build",
+    "goal": "Premium ergonomics at mid-tier money",
+    "total_cost": 525,
+    "items": [
+     {
+      "item": "Refurbished Steelcase Leap V2 from a vetted reseller",
+      "price": 525,
+      "why": "Sits at the sweet spot, $475-575 range"
+     }
+    ],
+    "rationale": "Confirm the warranty (12 years commonly advertised), cylinder, foam and fabric condition.",
+    "tradeoff": "Gives up the new-chair guarantee and some cosmetic perfection."
+   },
+   {
+    "name": "No-compromise build",
+    "goal": "Best chair new, for heavy daily use",
+    "total_cost": 1149,
+    "items": [
+     {
+      "item": "Steelcase Leap V2 new-old-stock (Crandall)",
+      "price": 1149,
+      "why": "New at well under $1,526 list"
+     },
+     {
+      "item": "Alternative: new Aeron, sized properly",
+      "price": 1395,
+      "why": "Mesh option"
+     },
+     {
+      "item": "Optional headrest",
+      "price": null,
+      "why": "Only if you need one"
+     }
+    ],
+    "rationale": "For 8+ hour days or back problems.",
+    "tradeoff": "Gives up the refurbished savings."
+   }
+  ],
+  "deals_found": [
+   {
+    "product": "Steelcase Leap V2 (new-old-stock, Crandall Office)",
+    "retailer": "Crandall Office",
+    "price": 1149,
+    "pack_size": 1,
+    "url": "https://crandalloffice.com/products/2026-steelcase-leap-v2-unopened-never-used-original-factory-condition",
+    "note": "Was $1,526"
+   },
+   {
+    "product": "IKEA Markus",
+    "retailer": "IKEA US",
+    "price": 299.99,
+    "pack_size": 1,
+    "url": "https://www.ikea.com/us/en/p/markus-office-chair-vissle-dark-gray-90289172/",
+    "note": "Seen via a review's quote of the listing, not the live page"
+   },
+   {
+    "product": "Costco True Innovations mesh chair",
+    "retailer": "Costco",
+    "price": 49.97,
+    "pack_size": 1,
+    "url": "https://www.costco.com/p/-/true-innovations-mesh-office-chair/4000233728",
+    "note": "Membership required; price from a tracker, was $99.99"
+   },
+   {
+    "product": "Workpro Quantum 9000",
+    "retailer": "Amazon",
+    "price": 193.79,
+    "pack_size": 1,
+    "url": "https://compare.deals/workpro-quantum-9000-series",
+    "note": "From; compare.deals, November 2026"
+   },
+   {
+    "product": "HON Ignition 2.0 (ReActiv)",
+    "retailer": "Walmart",
+    "price": 588.81,
+    "pack_size": 1,
+    "url": "https://www.walmart.com/c/kp/hon-ignition-2.0-chair",
+    "note": "Not a deal, just a price seen"
+   }
+  ],
+  "caveats": [
+   "Most prices are estimates from prior knowledge or aggregators; confirm before buying.",
+   "Wirecutter, Reddit and Amazon could not be read; only snippets were used.",
+   "Consumer Reports picks are brand-level only (Branch, IKEA, Staples); exact models are unconfirmed.",
+   "Buy-under thresholds are estimates; price histories were not verified.",
+   "Realistic life and the adjustability multiplier are rules of thumb, not tested.",
+   "No specific store price was seen for refurbished Leap V2; the $475-575 range comes from ErgoRated, an affiliate-style guide.",
+   "Aeron price rests on one source (ErgoRated $1,395).",
+   "Branch Pro price could not be confirmed.",
+   "Markus seat-depth adjustment is unconfirmed.",
+   "Autonomous lifetime warranty terms could not be verified.",
+   "Liquidator prices (~$450) are estimates, not checked listings, and carry little or no warranty.",
+   "Neutral Posture was not researched.",
+   "Other outlets (PCMag, Forbes Vetted, Tom's Guide, TechRadar, BTOD) were not read."
+  ],
+  "sources": [
+   {
+    "title": "Crandall Office: 2026 Steelcase Leap V2",
+    "url": "https://crandalloffice.com/products/2026-steelcase-leap-v2-unopened-never-used-original-factory-condition"
+   },
+   {
+    "title": "IKEA US: Markus office chair",
+    "url": "https://www.ikea.com/us/en/p/markus-office-chair-vissle-dark-gray-90289172/"
+   },
+   {
+    "title": "Costco: True Innovations mesh office chair",
+    "url": "https://www.costco.com/p/-/true-innovations-mesh-office-chair/4000233728"
+   },
+   {
+    "title": "compare.deals: Workpro Quantum 9000",
+    "url": "https://compare.deals/workpro-quantum-9000-series"
+   },
+   {
+    "title": "Walmart: HON Ignition 2.0",
+    "url": "https://www.walmart.com/c/kp/hon-ignition-2.0-chair"
+   },
+   {
+    "title": "Madison Seating",
+    "url": "https://www.madisonseating.com"
+   },
+   {
+    "title": "consumerreports.org: Best Budget Office Chairs - Consumer Reports",
+    "url": "https://www.consumerreports.org/home-garden/furniture/best-budget-office-chairs-a3150836368/"
+   },
+   {
+    "title": "ergorated.com: Best Ergonomic Chairs 2026: Aeron vs Leap V2 vs the $329 Underdog — ErgoRated",
+    "url": "https://ergorated.com/guides/best-ergonomic-chair-2026"
+   }
+  ],
+  "price_source": "live",
+  "coverage": {
+   "brands": [
+    {
+     "brand": "Herman Miller",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Steelcase",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Herman Miller x Logitech",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Humanscale",
+     "segment": "premium",
+     "status": "seen"
+    },
+    {
+     "brand": "Haworth",
+     "segment": "premium",
+     "status": "estimate"
+    },
+    {
+     "brand": "Branch",
+     "segment": "mainstream",
+     "status": "seen"
+    },
+    {
+     "brand": "Autonomous",
+     "segment": "mainstream",
+     "status": "seen"
+    },
+    {
+     "brand": "Secretlab",
+     "segment": "mainstream",
+     "status": "seen"
+    },
+    {
+     "brand": "Razer",
+     "segment": "mainstream",
+     "status": "unknown"
+    },
+    {
+     "brand": "Corsair",
+     "segment": "mainstream",
+     "status": "missing"
+    },
+    {
+     "brand": "Hon",
+     "segment": "mainstream",
+     "status": "seen"
+    },
+    {
+     "brand": "Sihoo",
+     "segment": "budget",
+     "status": "seen"
+    },
+    {
+     "brand": "Staples",
+     "segment": "store brand",
+     "status": "seen"
+    },
+    {
+     "brand": "Office Depot / OfficeMax",
+     "segment": "store brand",
+     "status": "missing"
+    },
+    {
+     "brand": "Costco",
+     "segment": "store brand",
+     "status": "seen"
+    },
+    {
+     "brand": "Amazon Basics",
+     "segment": "budget",
+     "status": "unknown"
+    },
+    {
+     "brand": "Walmart (Mainstays / Hyken)",
+     "segment": "budget",
+     "status": "missing"
+    },
+    {
+     "brand": "Target (Room Essentials / Threshold)",
+     "segment": "store brand",
+     "status": "missing"
+    },
+    {
+     "brand": "IKEA",
+     "segment": "budget",
+     "status": "seen"
+    },
+    {
+     "brand": "Flexispot",
+     "segment": "budget",
+     "status": "unknown"
+    },
+    {
+     "brand": "Hbada",
+     "segment": "budget",
+     "status": "unknown"
+    },
+    {
+     "brand": "Staples/Union & Scale",
+     "segment": "mainstream",
+     "status": "seen"
+    },
+    {
+     "brand": "Neutral Posture",
+     "segment": "eco/niche",
+     "status": "estimate"
+    },
+    {
+     "brand": "Used/Refurbished Aeron & Steelcase",
+     "segment": "enthusiast",
+     "status": "missing"
+    }
+   ],
+   "found_in_research": [
+    "Mainstays (Walmart)",
+    "Realspace (Office Depot)",
+    "Room Essentials (Target)"
+   ],
+   "added_in_check": [
+    "Used/Refurbished Aeron & Steelcase"
+   ]
+  }
+ }
+}
