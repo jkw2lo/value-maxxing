@@ -1,4 +1,5 @@
 <title>Value Maxxing</title>
+<meta name="claude:search" content="A shopping research tool. Type a product category and it writes a buying report: the best value pick, what to expect to pay, whether to buy now or wait for a sale, what actually predicts quality, and what to avoid. Reports have a quick read and a full version, are saved in a sidebar, and can be downloaded. Also called a buying guide maker, price researcher or consumer report.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>try{var vkT=localStorage.getItem('vk:theme');if(vkT&&vkT!=='auto')document.documentElement.setAttribute('data-vm-theme',vkT);}catch(e){}</script>
 <style>
@@ -623,6 +624,7 @@
   .vm-sources li { font-size: 13px; margin-bottom: 5px; break-inside: avoid; }
   .vm-sources a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
   .vm-sources a:hover { text-decoration: underline; }
+  .vm-sources-note { margin: -4px 0 10px; font-size: 13px; color: var(--ink-faint); }
   .vm-bands { display: flex; flex-direction: column; }
   .vm-band-row { display: grid; grid-template-columns: minmax(120px, 30%) minmax(0, 1fr) auto; gap: 12px; align-items: baseline; font-size: 13.5px; padding: 8px 0; border-bottom: 1px solid var(--rule); line-height: 1.4; }
   .vm-band-row:last-child { border-bottom: none; }
@@ -2560,13 +2562,24 @@ VERDICT_RULES,
       (c.extra.length ? "<p" + cls + "><b>Found during research, not on the starting list:</b> " + esc(c.extra.join(", ")) + ".</p>" : "");
   }
 
+  // Pages that were opened, then search results; a report from before they were told apart has one list.
+  function sourcesHTML(r, cls) {
+    function ol(list) {
+      return '<ol class="' + cls + '">' + list.map(function (s) {
+        return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title || s.url) + "</a></li>";
+      }).join("") + "</ol>";
+    }
+    var h = cls === "vm-sources" ? '<h4 class="vm-sub-h">' : "<h4>";
+    var search = r.sources.filter(function (s) { return s.via === "search"; }), read = r.sources.filter(function (s) { return s.via !== "search"; });
+    return (read.length ? h + (search.length ? "Pages read" : "Sources") + "</h4>" + ol(read) : "") +
+      (search.length ? h + "From search results</h4>" + '<p class="vm-sources-note">Only the summary in the search results was seen; the page itself wasn’t opened.</p>' + ol(search) : "");
+  }
+
   function renderNotes(r) {
     if (!r.caveats.length && !r.sources.length && !r.coverage.brands.length) return "";
     return '<div class="vm-card" id="acc-notes" style="scroll-margin-top:76px">' + coverageHTML(r, false) +
       (r.caveats.length ? '<h4 class="vm-sub-h">Caveats</h4><ul class="vm-caveats">' + r.caveats.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" : "") +
-      (r.sources.length ? '<h4 class="vm-sub-h">Sources</h4><ol class="vm-sources">' + r.sources.map(function (s) {
-        return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title || s.url) + "</a></li>";
-      }).join("") + "</ol>" : "") + "</div>";
+      sourcesHTML(r, "vm-sources") + "</div>";
   }
 
   // ============================================================
@@ -2863,7 +2876,7 @@ VERDICT_RULES,
 
     out += '<div class="doc-part" style="break-before:auto"><p class="doc-part-label">Notes</p><h2 id="s-notes">Caveats &amp; sources</h2>' + coverageHTML(r, true) +
       (r.caveats.length ? "<h4>Caveats</h4><ul>" + r.caveats.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" : "") +
-      (r.sources.length ? '<h4>Sources</h4><ol class="doc-sources">' + r.sources.map(function (s) { return '<li><a href="' + esc(s.url) + '">' + esc(s.title || s.url) + "</a></li>"; }).join("") + "</ol>" : "") +
+      sourcesHTML(r, "doc-sources") +
       "</div>" +
       '<p class="doc-end">Made with Value Maxxing.' + (word ? "" : " To reopen this report interactively, drop this file onto the Value Maxxing viewer.") + "</p>";
     return out;
@@ -3827,7 +3840,7 @@ VERDICT_RULES,
   function newJob(input) {
     return {
       id: "job-" + Date.now() + "-" + Math.random().toString(36).slice(2, 7), input: input, status: "running",
-      ctl: new AbortController(), brief: "", map: null, reads: [], added: [], log: [], lookups: 0,
+      ctl: new AbortController(), brief: "", map: null, reads: [], found: [], added: [], log: [], lookups: 0,
       error: "", canRetryStructure: false, offerEstimate: false,
       steps: [{ state: "active", note: "Listing the brands a shopper expects, from what Claude knows" }, { state: "", note: "Waiting" }, { state: "", note: "Waiting" }, { state: "", note: "Waiting" }, { state: "", note: "Waiting" }]
     };
@@ -3940,7 +3953,21 @@ VERDICT_RULES,
     var t = typeof res.payload === "string" ? res.payload : (res.content || []).filter(function (b) { return b.type === "text"; }).map(function (b) { return b.text; }).join("\n");
     return String(t || "").slice(0, 6000);
   }
-  var browserQueue = Promise.resolve();
+  // What a search page showed: its results, in order, without the paid ones.
+  function searchResults(text) {
+    var all = [], cur = null;
+    String(text || "").split("\n").forEach(function (line) {
+      var m = /^\s*(\d{1,2})\.\s+(\S.*)$/.exec(line), t = line.trim();
+      if (m && +m[1] === all.length + 1) { cur = { title: m[2].trim(), snippet: [], url: "" }; all.push(cur); return; }
+      if (!cur || cur.url || !t) return;
+      if (/^([a-z0-9-]+\.)+[a-z]{2,}(\/\S*)?$/i.test(t)) cur.url = "https://" + t; else cur.snippet.push(t);
+    });
+    return all.filter(function (x) { return x.url && !/\(Sponsored link/i.test(x.title); });
+  }
+  function hostOf(url) { try { return new URL(url).hostname.toLowerCase().replace(/^www\./, ""); } catch (e) { return ""; } }
+  // The same page however it's written: no www, query, hash or closing slash.
+  function urlKey(url) { try { return hostOf(url) + new URL(url).pathname.toLowerCase().replace(/\/+$/, ""); } catch (e) { return ""; } }
+  var browserQueue = Promise.resolve(), lastPage = "";
   function readViaBrowser(job, url, signal) {
     var run = browserQueue.then(function () {
       if (signal && signal.aborted) throw new Error("Stopped");
@@ -3955,9 +3982,18 @@ VERDICT_RULES,
             .then(function (res2) { var t2 = pageText(res2); return t2.length > text.length ? t2 : text; });
         })
         .then(function (text) {
-          if (text.length >= 300 && !/lite\.duckduckgo\.com/.test(url)) {
-            var title = (text.split("\n").map(function (l) { return l.trim(); }).filter(function (l) { return l.length > 8; })[0] || "").slice(0, 90);
-            var host = url; try { host = new URL(url).hostname.replace(/^www\./, ""); } catch (e) {}
+          // A site that won't open leaves the last page on screen: its words belong to that page, not this one.
+          var at = (/^URL:\s*(\S+)/m.exec(text) || [])[1] || "", stuck = at && at === lastPage && hostOf(at) !== hostOf(url);
+          if (at) lastPage = at;
+          if (stuck) return "(That site didn't open. It may block automated reading; try a search instead.)";
+          if (/lite\.duckduckgo\.com/.test(url)) {
+            var found = searchResults(text);
+            found.forEach(function (x) { job.found.push(x); });
+            // Hand over just the results: the page also has paid links and a long list of countries.
+            if (found.length) return found.map(function (x, i) { return (i + 1) + ". " + x.title + "\n" + x.snippet.join(" ") + "\n" + x.url; }).join("\n\n");
+          } else if (text.length >= 300) {
+            var title = (text.split("\n").map(function (l) { return l.trim().replace(/^Title:\s*/, ""); }).filter(function (l) { return l.length > 8; })[0] || "").slice(0, 90);
+            var host = hostOf(url) || url;
             job.reads.push({ title: title ? host + ": " + title : host, url: url });
           }
           return text || "(The page had no readable text. It may block automated reading; try a search instead.)";
@@ -4179,12 +4215,34 @@ VERDICT_RULES,
     return { brands: brands, found_in_research: extra, added_in_check: job.added || [] };
   }
 
+  // The report's sources. Each is marked "read" (the page was opened) or "search" (only its summary in
+  // the search results was seen): the sites the research names, since most of it comes from summaries.
   function mergeSources(job, r) {
-    var have = {};
-    var good = L(r.sources).filter(function (x) { return x && /^https?:\/\//.test(x.url || ""); });
-    good.forEach(function (x) { have[x.url] = 1; });
-    job.reads.forEach(function (x) { if (!have[x.url]) { have[x.url] = 1; good.push({ title: x.title, url: x.url }); } });
-    return good.slice(0, 40);
+    var named = L(r.sources).filter(function (x) { return x && /^https?:\/\//.test(x.url || ""); });
+    if (!job.input.live) return named.slice(0, 40); // nothing was looked up, so nothing to check them against
+    var titles = {}, have = {}, hosts = {}, perHost = {}, read = [], search = [], brief = normName(job.brief);
+    named.forEach(function (x) { titles[urlKey(x.url)] = x.title; });
+    function add(list, x, via) {
+      var k = urlKey(x.url);
+      if (!k || have[k]) return;
+      have[k] = 1; list.push({ title: titles[k] || x.title || x.url, url: x.url, via: via });
+    }
+    job.reads.forEach(function (x) { add(read, x, "read"); });
+    job.found.forEach(function (x) { hosts[hostOf(x.url)] = 1; });
+    // Claude's own list, as long as the site really came up in a search.
+    named.forEach(function (x) { if (hosts[hostOf(x.url)]) add(search, x, "search"); });
+    function isNamed(x) {
+      var h = hostOf(x.url), name = normName(h.split(".").slice(-2)[0]);
+      if (/wirecutter/i.test(x.url)) name = "wirecutter";
+      return String(job.brief).indexOf(h) >= 0 || (name.length > 3 && brief.indexOf(name) >= 0);
+    }
+    job.found.filter(isNamed).forEach(function (x) {
+      var h = hostOf(x.url);
+      if (have[urlKey(x.url)] || (perHost[h] || 0) >= 2) return;
+      perHost[h] = (perHost[h] || 0) + 1;
+      add(search, { title: h + ": " + x.title, url: x.url }, "search");
+    });
+    return read.slice(0, 25).concat(search.slice(0, 15));
   }
 
   function structureBrief(job, signal) {

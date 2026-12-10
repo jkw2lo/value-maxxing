@@ -17,6 +17,7 @@ const headKeep = head.slice(head.indexOf("<script>")).trim();
 
 const out = [
   "<title>Value Maxxing</title>",
+  '<meta name="claude:search" content="A shopping research tool. Type a product category and it writes a buying report: the best value pick, what to expect to pay, whether to buy now or wait for a sale, what actually predicts quality, and what to avoid. Reports have a quick read and a full version, are saved in a sidebar, and can be downloaded. Also called a buying guide maker, price researcher or consumer report.">',
   '<meta name="claude:viewport-fit-sides" content="cover">',
   headKeep,
   body.trim(),
